@@ -1,0 +1,576 @@
+{
+    "": {
+        "pages": [
+            "page_0001",
+            "page_0002",
+            "page_0004",
+            "page_0005",
+            "page_0006",
+            "page_0007",
+            "page_0008",
+            "page_0010",
+            "page_0011",
+            "page_0012",
+            "page_0013",
+            "page_0015",
+            "page_0017",
+            "page_0018",
+            "page_0019",
+            "page_0020",
+            "page_0021",
+            "page_0022",
+            "page_0023",
+            "page_0024",
+            "page_0025",
+            "page_0026",
+            "page_0027",
+            "page_0029",
+            "page_0030",
+            "page_0031",
+            "page_0032",
+            "page_0033",
+            "page_0034",
+            "page_0035",
+            "page_0036",
+            "page_0037",
+            "page_0038",
+            "page_0039",
+            "page_0040",
+            "page_0041",
+            "page_0043",
+            "page_0044",
+            "page_0045",
+            "page_0046",
+            "page_0047",
+            "page_0048",
+            "page_0049",
+            "page_0050",
+            "page_0051",
+            "page_0052",
+            "page_0053",
+            "page_0054",
+            "page_0055",
+            "page_0056",
+            "page_0057",
+            "page_0058",
+            "page_0059",
+            "page_0060",
+            "page_0061",
+            "page_0062",
+            "page_0064",
+            "page_0065",
+            "page_0066",
+            "page_0067",
+            "page_0068",
+            "page_0069",
+            "page_0070",
+            "page_0071",
+            "page_0072",
+            "page_0073",
+            "page_0074",
+            "page_0075",
+            "page_0076",
+            "page_0077",
+            "page_0078",
+            "page_0079",
+            "page_0080",
+            "page_0081",
+            "page_0082",
+            "page_0083",
+            "page_0084",
+            "page_0085",
+            "page_0086",
+            "page_0087",
+            "page_0088",
+            "page_0089",
+            "page_0091",
+            "page_0092",
+            "page_0093",
+            "page_0094",
+            "page_0095",
+            "page_0096",
+            "page_0098",
+            "page_0099",
+            "page_0100",
+            "page_0101",
+            "page_0102",
+            "page_0103",
+            "page_0104",
+            "page_0105",
+            "page_0106",
+            "page_0107",
+            "page_0108",
+            "page_0109",
+            "page_0110",
+            "page_0111",
+            "page_0112",
+            "page_0113",
+            "page_0114",
+            "page_0115",
+            "page_0117",
+            "page_0118",
+            "page_0120",
+            "page_0121",
+            "page_0123",
+            "page_0124",
+            "page_0126",
+            "page_0127",
+            "page_0129",
+            "page_0130",
+            "page_0131",
+            "page_0133",
+            "page_0135",
+            "page_0136",
+            "page_0137",
+            "page_0138",
+            "page_0139",
+            "page_0140",
+            "page_0141",
+            "page_0142",
+            "page_0143",
+            "page_0144",
+            "page_0145",
+            "page_0146",
+            "page_0147",
+            "page_0148",
+            "page_0149",
+            "page_0150",
+            "page_0151",
+            "page_0152",
+            "page_0153",
+            "page_0155",
+            "page_0156",
+            "page_0157",
+            "page_0159",
+            "page_0160",
+            "page_0161",
+            "page_0162",
+            "page_0163",
+            "page_0165",
+            "page_0167",
+            "page_0169",
+            "page_0170",
+            "page_0171",
+            "page_0173",
+            "page_0174",
+            "page_0176",
+            "page_0178",
+            "page_0180"
+        ],
+        "chunks": [
+            "islamic___page_0001_1",
+            "islamic___page_0002_1",
+            "islamic___page_0004_1",
+            "islamic___page_0005_1",
+            "islamic___page_0006_1",
+            "islamic___page_0007_1",
+            "islamic___page_0008_1",
+            "islamic___page_0010_1",
+            "islamic___page_0011_1",
+            "islamic___page_0012_1",
+            "islamic___page_0013_1",
+            "islamic___page_0015_1",
+            "islamic___page_0017_1",
+            "islamic___page_0018_1",
+            "islamic___page_0019_1",
+            "islamic___page_0020_1",
+            "islamic___page_0021_1",
+            "islamic___page_0022_1",
+            "islamic___page_0023_1",
+            "islamic___page_0023_2",
+            "islamic___page_0024_1",
+            "islamic___page_0025_1",
+            "islamic___page_0026_1",
+            "islamic___page_0027_1",
+            "islamic___page_0029_1",
+            "islamic___page_0030_1",
+            "islamic___page_0031_1",
+            "islamic___page_0032_1",
+            "islamic___page_0033_1",
+            "islamic___page_0034_1",
+            "islamic___page_0035_1",
+            "islamic___page_0036_1",
+            "islamic___page_0037_1",
+            "islamic___page_0037_2",
+            "islamic___page_0038_1",
+            "islamic___page_0039_1",
+            "islamic___page_0040_1",
+            "islamic___page_0041_1",
+            "islamic___page_0043_1",
+            "islamic___page_0043_2",
+            "islamic___page_0044_1",
+            "islamic___page_0045_1",
+            "islamic___page_0046_1",
+            "islamic___page_0046_2",
+            "islamic___page_0046_3",
+            "islamic___page_0047_1",
+            "islamic___page_0047_2",
+            "islamic___page_0048_1",
+            "islamic___page_0049_1",
+            "islamic___page_0050_1",
+            "islamic___page_0051_1",
+            "islamic___page_0051_2",
+            "islamic___page_0052_1",
+            "islamic___page_0053_1",
+            "islamic___page_0054_1",
+            "islamic___page_0055_1",
+            "islamic___page_0055_2",
+            "islamic___page_0056_1",
+            "islamic___page_0057_1",
+            "islamic___page_0058_1",
+            "islamic___page_0059_1",
+            "islamic___page_0060_1",
+            "islamic___page_0061_1",
+            "islamic___page_0062_1",
+            "islamic___page_0064_1",
+            "islamic___page_0065_1",
+            "islamic___page_0066_1",
+            "islamic___page_0067_1",
+            "islamic___page_0068_1",
+            "islamic___page_0068_2",
+            "islamic___page_0069_1",
+            "islamic___page_0070_1",
+            "islamic___page_0071_1",
+            "islamic___page_0072_1",
+            "islamic___page_0072_2",
+            "islamic___page_0072_3",
+            "islamic___page_0073_1",
+            "islamic___page_0074_1",
+            "islamic___page_0075_1",
+            "islamic___page_0076_1",
+            "islamic___page_0076_2",
+            "islamic___page_0077_1",
+            "islamic___page_0078_1",
+            "islamic___page_0079_1",
+            "islamic___page_0079_2",
+            "islamic___page_0080_1",
+            "islamic___page_0081_1",
+            "islamic___page_0082_1",
+            "islamic___page_0083_1",
+            "islamic___page_0084_1",
+            "islamic___page_0085_1",
+            "islamic___page_0086_1",
+            "islamic___page_0086_2",
+            "islamic___page_0086_3",
+            "islamic___page_0087_1",
+            "islamic___page_0087_2",
+            "islamic___page_0087_3",
+            "islamic___page_0088_1",
+            "islamic___page_0088_2",
+            "islamic___page_0088_3",
+            "islamic___page_0089_1",
+            "islamic___page_0091_1",
+            "islamic___page_0092_1",
+            "islamic___page_0093_1",
+            "islamic___page_0094_1",
+            "islamic___page_0095_1",
+            "islamic___page_0096_1",
+            "islamic___page_0098_1",
+            "islamic___page_0099_1",
+            "islamic___page_0100_1",
+            "islamic___page_0101_1",
+            "islamic___page_0102_1",
+            "islamic___page_0102_2",
+            "islamic___page_0103_1",
+            "islamic___page_0104_1",
+            "islamic___page_0104_2",
+            "islamic___page_0104_3",
+            "islamic___page_0105_1",
+            "islamic___page_0106_1",
+            "islamic___page_0107_1",
+            "islamic___page_0108_1",
+            "islamic___page_0109_1",
+            "islamic___page_0110_1",
+            "islamic___page_0111_1",
+            "islamic___page_0112_1",
+            "islamic___page_0113_1",
+            "islamic___page_0114_1",
+            "islamic___page_0115_1",
+            "islamic___page_0117_1",
+            "islamic___page_0118_1",
+            "islamic___page_0120_1",
+            "islamic___page_0121_1",
+            "islamic___page_0121_2",
+            "islamic___page_0123_1",
+            "islamic___page_0123_2",
+            "islamic___page_0123_3",
+            "islamic___page_0123_4",
+            "islamic___page_0124_1",
+            "islamic___page_0126_1",
+            "islamic___page_0127_1",
+            "islamic___page_0129_1",
+            "islamic___page_0129_2",
+            "islamic___page_0129_3",
+            "islamic___page_0130_1",
+            "islamic___page_0131_1",
+            "islamic___page_0133_1",
+            "islamic___page_0135_1",
+            "islamic___page_0136_1",
+            "islamic___page_0137_1",
+            "islamic___page_0137_2",
+            "islamic___page_0137_3",
+            "islamic___page_0138_1",
+            "islamic___page_0139_1",
+            "islamic___page_0140_1",
+            "islamic___page_0141_1",
+            "islamic___page_0142_1",
+            "islamic___page_0142_2",
+            "islamic___page_0143_1",
+            "islamic___page_0143_2",
+            "islamic___page_0143_3",
+            "islamic___page_0144_1",
+            "islamic___page_0145_1",
+            "islamic___page_0146_1",
+            "islamic___page_0146_2",
+            "islamic___page_0147_1",
+            "islamic___page_0148_1",
+            "islamic___page_0149_1",
+            "islamic___page_0150_1",
+            "islamic___page_0151_1",
+            "islamic___page_0152_1",
+            "islamic___page_0153_1",
+            "islamic___page_0155_1",
+            "islamic___page_0156_1",
+            "islamic___page_0156_2",
+            "islamic___page_0157_1",
+            "islamic___page_0159_1",
+            "islamic___page_0160_1",
+            "islamic___page_0161_1",
+            "islamic___page_0162_1",
+            "islamic___page_0163_1",
+            "islamic___page_0165_1",
+            "islamic___page_0165_2",
+            "islamic___page_0165_3",
+            "islamic___page_0165_4",
+            "islamic___page_0165_5",
+            "islamic___page_0165_6",
+            "islamic___page_0167_1",
+            "islamic___page_0169_1",
+            "islamic___page_0170_1",
+            "islamic___page_0171_1",
+            "islamic___page_0173_1",
+            "islamic___page_0173_2",
+            "islamic___page_0174_1",
+            "islamic___page_0176_1",
+            "islamic___page_0178_1",
+            "islamic___page_0180_1"
+        ]
+    },
+    "المحتويات": {
+        "pages": [
+            "page_0003"
+        ],
+        "chunks": [
+            "islamic_المحت__page_0003_1"
+        ]
+    },
+    " - التقويم :": {
+        "pages": [
+            "page_0009"
+        ],
+        "chunks": [
+            "islamic__التقو_page_0009_1"
+        ]
+    },
+    " - نشاط :": {
+        "pages": [
+            "page_0014"
+        ],
+        "chunks": [
+            "islamic__نشاط__page_0014_1"
+        ]
+    },
+    " - سُورة النُّورِ لِلحفظ والتَّفسيرِ": {
+        "pages": [
+            "page_0016"
+        ],
+        "chunks": [
+            "islamic__سورة_page_0016_1"
+        ]
+    },
+    " - دوافع الإفك :": {
+        "pages": [
+            "page_0028"
+        ],
+        "chunks": [
+            "islamic__دوافع_page_0028_1",
+            "islamic__دوافع_page_0028_2"
+        ]
+    },
+    " - حرمة المنازل :": {
+        "pages": [
+            "page_0042"
+        ],
+        "chunks": [
+            "islamic__حرمة__page_0042_1",
+            "islamic__حرمة__page_0042_2"
+        ]
+    },
+    " - المشهد الرابع :": {
+        "pages": [
+            "page_0063"
+        ],
+        "chunks": [
+            "islamic__المشه_page_0063_1"
+        ]
+    },
+    "أنواعُ الإرثِ": {
+        "pages": [
+            "page_0090"
+        ],
+        "chunks": [
+            "islamic_أنواع__page_0090_1"
+        ]
+    },
+    "خلاصة أحكام الميراث": {
+        "pages": [
+            "page_0097"
+        ],
+        "chunks": [
+            "islamic_خلاصة__page_0097_1"
+        ]
+    },
+    " - موانع الحملِ ، الإجهاضِ ، وتنظيمِ النسلِ وتحديدُه :": {
+        "pages": [
+            "page_0116"
+        ],
+        "chunks": [
+            "islamic__موانع_page_0116_1"
+        ]
+    },
+    " - أقسام اليمين وحكمها": {
+        "pages": [
+            "page_0119"
+        ],
+        "chunks": [
+            "islamic__أقسام_page_0119_1",
+            "islamic__أقسام_page_0119_2"
+        ]
+    },
+    "النذور - مشروعية النذر في الإسلام :": {
+        "pages": [
+            "page_0122"
+        ],
+        "chunks": [
+            "islamic_النذو_أنواع_page_0122_1",
+            "islamic_النذو_مشروع_page_0122_2"
+        ]
+    },
+    "النذور - أنواع النذر :": {
+        "pages": [
+            "page_0122"
+        ],
+        "chunks": [
+            "islamic_النذو_أنواع_page_0122_3"
+        ]
+    },
+    "الوقف": {
+        "pages": [
+            "page_0125"
+        ],
+        "chunks": [
+            "islamic_الوقف__page_0125_1",
+            "islamic_الوقف__page_0125_2",
+            "islamic_الوقف__page_0125_3",
+            "islamic_الوقف__page_0125_4",
+            "islamic_الوقف__page_0125_5"
+        ]
+    },
+    " - الدَّيْنُ": {
+        "pages": [
+            "page_0128"
+        ],
+        "chunks": [
+            "islamic__الد_page_0128_1",
+            "islamic__الد_page_0128_2",
+            "islamic__الد_page_0128_3",
+            "islamic__الد_page_0128_4"
+        ]
+    },
+    " - الأُمَّةُ الْإِسْلَامِيَّةُ وَخَصَائِصُهَا": {
+        "pages": [
+            "page_0132"
+        ],
+        "chunks": [
+            "islamic__الأم_page_0132_1"
+        ]
+    },
+    " - نشأة الأمة الإسلامية": {
+        "pages": [
+            "page_0134"
+        ],
+        "chunks": [
+            "islamic__نشأة__page_0134_1"
+        ]
+    },
+    "الإسلام دين التوحيد": {
+        "pages": [
+            "page_0154"
+        ],
+        "chunks": [
+            "islamic_الإسل__page_0154_1"
+        ]
+    },
+    " - حظ المسلم من الإيمان بأسماء الله وصفاته :": {
+        "pages": [
+            "page_0158"
+        ],
+        "chunks": [
+            "islamic__حظ_ال_page_0158_1"
+        ]
+    },
+    " - الإيمان والعلم في كتب السنة": {
+        "pages": [
+            "page_0164"
+        ],
+        "chunks": [
+            "islamic__الإيم_page_0164_1",
+            "islamic__الإيم_page_0164_2",
+            "islamic__الإيم_page_0164_3"
+        ]
+    },
+    "الدِّينُ يُسْرٌ - التَّقْوِيمُ :": {
+        "pages": [
+            "page_0166"
+        ],
+        "chunks": [
+            "islamic_الد_الت_page_0166_1"
+        ]
+    },
+    " - علامةُ المنافقِ": {
+        "pages": [
+            "page_0168"
+        ],
+        "chunks": [
+            "islamic__علامة_page_0168_1"
+        ]
+    },
+    "العلم": {
+        "pages": [
+            "page_0172"
+        ],
+        "chunks": [
+            "islamic_العلم__page_0172_1"
+        ]
+    },
+    " - باب الانتفاع بالعلم والعمل به": {
+        "pages": [
+            "page_0175"
+        ],
+        "chunks": [
+            "islamic__باب_ا_page_0175_1",
+            "islamic__باب_ا_page_0175_2",
+            "islamic__باب_ا_page_0175_3"
+        ]
+    },
+    " - باب من بلغ علماً أو كتمه": {
+        "pages": [
+            "page_0177"
+        ],
+        "chunks": [
+            "islamic__باب_م_page_0177_1",
+            "islamic__باب_م_page_0177_2",
+            "islamic__باب_م_page_0177_3"
+        ]
+    }
+}

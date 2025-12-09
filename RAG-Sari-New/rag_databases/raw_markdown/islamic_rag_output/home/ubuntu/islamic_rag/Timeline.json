@@ -1,0 +1,32 @@
+[
+    {
+        "event": "حدث في ٧٣٩٧",
+        "date": "٧٣٩٧",
+        "source_pages": [
+            "page_0164"
+        ],
+        "source_chunks": [
+            "islamic__الإيم_page_0164_3"
+        ]
+    },
+    {
+        "event": "حدث في ٢٦٠٢",
+        "date": "٢٦٠٢",
+        "source_pages": [
+            "page_0164"
+        ],
+        "source_chunks": [
+            "islamic__الإيم_page_0164_3"
+        ]
+    },
+    {
+        "event": "حدث في ٢٠٠٨",
+        "date": "٢٠٠٨",
+        "source_pages": [
+            "page_0180"
+        ],
+        "source_chunks": [
+            "islamic___page_0180_1"
+        ]
+    }
+]

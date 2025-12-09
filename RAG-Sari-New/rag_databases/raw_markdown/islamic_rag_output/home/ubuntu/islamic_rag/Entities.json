@@ -1,0 +1,7606 @@
+[
+    {
+        "name": "جمهورية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0001"
+        ],
+        "source_chunks": [
+            "islamic___page_0001_1"
+        ]
+    },
+    {
+        "name": "السودان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0001"
+        ],
+        "source_chunks": [
+            "islamic___page_0001_1"
+        ]
+    },
+    {
+        "name": "التعليم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0001"
+        ],
+        "source_chunks": [
+            "islamic___page_0001_1"
+        ]
+    },
+    {
+        "name": "الثانوي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0001"
+        ],
+        "source_chunks": [
+            "islamic___page_0001_1"
+        ]
+    },
+    {
+        "name": "التربية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0001"
+        ],
+        "source_chunks": [
+            "islamic___page_0001_1"
+        ]
+    },
+    {
+        "name": "المركز",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0002"
+        ],
+        "source_chunks": [
+            "islamic___page_0002_1"
+        ]
+    },
+    {
+        "name": "القومي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0002",
+            "page_0180"
+        ],
+        "source_chunks": [
+            "islamic___page_0002_1",
+            "islamic___page_0180_1"
+        ]
+    },
+    {
+        "name": "للمناهج",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0002",
+            "page_0180"
+        ],
+        "source_chunks": [
+            "islamic___page_0002_1",
+            "islamic___page_0180_1"
+        ]
+    },
+    {
+        "name": "والبحث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0002",
+            "page_0180"
+        ],
+        "source_chunks": [
+            "islamic___page_0002_1",
+            "islamic___page_0180_1"
+        ]
+    },
+    {
+        "name": "التربوي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0002",
+            "page_0180"
+        ],
+        "source_chunks": [
+            "islamic___page_0002_1",
+            "islamic___page_0180_1"
+        ]
+    },
+    {
+        "name": "الإفك",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0003",
+            "page_0025",
+            "page_0026",
+            "page_0029",
+            "page_0030",
+            "page_0031",
+            "page_0035"
+        ],
+        "source_chunks": [
+            "islamic_المحت__page_0003_1",
+            "islamic___page_0025_1",
+            "islamic___page_0026_1",
+            "islamic___page_0029_1",
+            "islamic___page_0030_1",
+            "islamic___page_0031_1",
+            "islamic___page_0035_1"
+        ]
+    },
+    {
+        "name": "حادثة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0003",
+            "page_0030"
+        ],
+        "source_chunks": [
+            "islamic_المحت__page_0003_1",
+            "islamic___page_0030_1"
+        ]
+    },
+    {
+        "name": "آداب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0003",
+            "page_0074"
+        ],
+        "source_chunks": [
+            "islamic_المحت__page_0003_1",
+            "islamic___page_0074_1"
+        ]
+    },
+    {
+        "name": "صفات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0003",
+            "page_0066",
+            "page_0101"
+        ],
+        "source_chunks": [
+            "islamic_المحت__page_0003_1",
+            "islamic___page_0066_1",
+            "islamic___page_0101_1"
+        ]
+    },
+    {
+        "name": "آيات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0003",
+            "page_0084",
+            "page_0105"
+        ],
+        "source_chunks": [
+            "islamic_المحت__page_0003_1",
+            "islamic___page_0084_1",
+            "islamic___page_0105_1"
+        ]
+    },
+    {
+        "name": "الوقف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0004",
+            "page_0125",
+            "page_0127"
+        ],
+        "source_chunks": [
+            "islamic___page_0004_1",
+            "islamic_الوقف__page_0125_1",
+            "islamic_الوقف__page_0125_5",
+            "islamic___page_0127_1"
+        ]
+    },
+    {
+        "name": "اليمين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0004",
+            "page_0119",
+            "page_0120",
+            "page_0121"
+        ],
+        "source_chunks": [
+            "islamic___page_0004_1",
+            "islamic__أقسام_page_0119_1",
+            "islamic__أقسام_page_0119_2",
+            "islamic___page_0120_1",
+            "islamic___page_0121_2"
+        ]
+    },
+    {
+        "name": "مشروعي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0004"
+        ],
+        "source_chunks": [
+            "islamic___page_0004_1"
+        ]
+    },
+    {
+        "name": "أنواع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0004"
+        ],
+        "source_chunks": [
+            "islamic___page_0004_1"
+        ]
+    },
+    {
+        "name": "شروط",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0004",
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0004_1",
+            "islamic___page_0129_1"
+        ]
+    },
+    {
+        "name": "الأم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0005",
+            "page_0090",
+            "page_0098",
+            "page_0142"
+        ],
+        "source_chunks": [
+            "islamic___page_0005_1",
+            "islamic_أنواع__page_0090_1",
+            "islamic___page_0098_1",
+            "islamic___page_0142_1"
+        ]
+    },
+    {
+        "name": "الإسلامية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0005",
+            "page_0006",
+            "page_0111",
+            "page_0127",
+            "page_0135",
+            "page_0136",
+            "page_0138",
+            "page_0142",
+            "page_0143",
+            "page_0144",
+            "page_0145",
+            "page_0147",
+            "page_0148",
+            "page_0150",
+            "page_0151",
+            "page_0153"
+        ],
+        "source_chunks": [
+            "islamic___page_0005_1",
+            "islamic___page_0006_1",
+            "islamic___page_0111_1",
+            "islamic___page_0127_1",
+            "islamic___page_0135_1",
+            "islamic___page_0136_1",
+            "islamic___page_0138_1",
+            "islamic___page_0142_1",
+            "islamic___page_0142_2",
+            "islamic___page_0143_3",
+            "islamic___page_0144_1",
+            "islamic___page_0145_1",
+            "islamic___page_0147_1",
+            "islamic___page_0148_1",
+            "islamic___page_0150_1",
+            "islamic___page_0151_1",
+            "islamic___page_0153_1"
+        ]
+    },
+    {
+        "name": "الإسلام",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0005",
+            "page_0006",
+            "page_0051",
+            "page_0052",
+            "page_0087",
+            "page_0111",
+            "page_0112",
+            "page_0115",
+            "page_0118",
+            "page_0131",
+            "page_0160"
+        ],
+        "source_chunks": [
+            "islamic___page_0005_1",
+            "islamic___page_0006_1",
+            "islamic___page_0051_2",
+            "islamic___page_0052_1",
+            "islamic___page_0087_3",
+            "islamic___page_0111_1",
+            "islamic___page_0112_1",
+            "islamic___page_0115_1",
+            "islamic___page_0118_1",
+            "islamic___page_0131_1",
+            "islamic___page_0160_1"
+        ]
+    },
+    {
+        "name": "التوحيد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0005",
+            "page_0154",
+            "page_0160",
+            "page_0161",
+            "page_0162"
+        ],
+        "source_chunks": [
+            "islamic___page_0005_1",
+            "islamic_الإسل__page_0154_1",
+            "islamic___page_0160_1",
+            "islamic___page_0161_1",
+            "islamic___page_0162_1"
+        ]
+    },
+    {
+        "name": "توحيد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0005",
+            "page_0154",
+            "page_0155",
+            "page_0156",
+            "page_0157"
+        ],
+        "source_chunks": [
+            "islamic___page_0005_1",
+            "islamic_الإسل__page_0154_1",
+            "islamic___page_0155_1",
+            "islamic___page_0156_1",
+            "islamic___page_0157_1"
+        ]
+    },
+    {
+        "name": "تتعلق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0006"
+        ],
+        "source_chunks": [
+            "islamic___page_0006_1"
+        ]
+    },
+    {
+        "name": "أحكام",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0006",
+            "page_0086"
+        ],
+        "source_chunks": [
+            "islamic___page_0006_1",
+            "islamic___page_0086_3"
+        ]
+    },
+    {
+        "name": "أخرى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0006"
+        ],
+        "source_chunks": [
+            "islamic___page_0006_1"
+        ]
+    },
+    {
+        "name": "وسيكون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0007"
+        ],
+        "source_chunks": [
+            "islamic___page_0007_1"
+        ]
+    },
+    {
+        "name": "لهذا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0007"
+        ],
+        "source_chunks": [
+            "islamic___page_0007_1"
+        ]
+    },
+    {
+        "name": "المقرر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0007"
+        ],
+        "source_chunks": [
+            "islamic___page_0007_1"
+        ]
+    },
+    {
+        "name": "الدراسي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0007"
+        ],
+        "source_chunks": [
+            "islamic___page_0007_1"
+        ]
+    },
+    {
+        "name": "نتائجه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0007"
+        ],
+        "source_chunks": [
+            "islamic___page_0007_1"
+        ]
+    },
+    {
+        "name": "المد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0008",
+            "page_0009",
+            "page_0010",
+            "page_0011",
+            "page_0012",
+            "page_0013",
+            "page_0015"
+        ],
+        "source_chunks": [
+            "islamic___page_0008_1",
+            "islamic__التقو_page_0009_1",
+            "islamic___page_0010_1",
+            "islamic___page_0011_1",
+            "islamic___page_0012_1",
+            "islamic___page_0013_1",
+            "islamic___page_0015_1"
+        ]
+    },
+    {
+        "name": "الفرعي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0008"
+        ],
+        "source_chunks": [
+            "islamic___page_0008_1"
+        ]
+    },
+    {
+        "name": "الطبيعي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0008"
+        ],
+        "source_chunks": [
+            "islamic___page_0008_1"
+        ]
+    },
+    {
+        "name": "معناه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0008"
+        ],
+        "source_chunks": [
+            "islamic___page_0008_1"
+        ]
+    },
+    {
+        "name": "الأصلي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0008"
+        ],
+        "source_chunks": [
+            "islamic___page_0008_1"
+        ]
+    },
+    {
+        "name": "المتصل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0009",
+            "page_0011"
+        ],
+        "source_chunks": [
+            "islamic__التقو_page_0009_1",
+            "islamic___page_0011_1"
+        ]
+    },
+    {
+        "name": "المنفصل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0009"
+        ],
+        "source_chunks": [
+            "islamic__التقو_page_0009_1"
+        ]
+    },
+    {
+        "name": "الانفصال",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0009"
+        ],
+        "source_chunks": [
+            "islamic__التقو_page_0009_1"
+        ]
+    },
+    {
+        "name": "السبب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0009"
+        ],
+        "source_chunks": [
+            "islamic__التقو_page_0009_1"
+        ]
+    },
+    {
+        "name": "العارض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0010",
+            "page_0011"
+        ],
+        "source_chunks": [
+            "islamic___page_0010_1",
+            "islamic___page_0011_1"
+        ]
+    },
+    {
+        "name": "للسكون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0010",
+            "page_0011"
+        ],
+        "source_chunks": [
+            "islamic___page_0010_1",
+            "islamic___page_0011_1"
+        ]
+    },
+    {
+        "name": "اللين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0010"
+        ],
+        "source_chunks": [
+            "islamic___page_0010_1"
+        ]
+    },
+    {
+        "name": "السكون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0010",
+            "page_0011"
+        ],
+        "source_chunks": [
+            "islamic___page_0010_1",
+            "islamic___page_0011_1"
+        ]
+    },
+    {
+        "name": "سورة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0012",
+            "page_0017",
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0012_1",
+            "islamic___page_0017_1",
+            "islamic___page_0104_3"
+        ]
+    },
+    {
+        "name": "لازم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0012",
+            "page_0013",
+            "page_0068"
+        ],
+        "source_chunks": [
+            "islamic___page_0012_1",
+            "islamic___page_0013_1",
+            "islamic___page_0068_2"
+        ]
+    },
+    {
+        "name": "اللازم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0012",
+            "page_0013"
+        ],
+        "source_chunks": [
+            "islamic___page_0012_1",
+            "islamic___page_0013_1"
+        ]
+    },
+    {
+        "name": "سكون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0012",
+            "page_0013"
+        ],
+        "source_chunks": [
+            "islamic___page_0012_1",
+            "islamic___page_0013_1"
+        ]
+    },
+    {
+        "name": "مخفف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0013"
+        ],
+        "source_chunks": [
+            "islamic___page_0013_1"
+        ]
+    },
+    {
+        "name": "المقطعة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0014"
+        ],
+        "source_chunks": [
+            "islamic__نشاط__page_0014_1"
+        ]
+    },
+    {
+        "name": "مجموعة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0014",
+            "page_0017"
+        ],
+        "source_chunks": [
+            "islamic__نشاط__page_0014_1",
+            "islamic___page_0017_1"
+        ]
+    },
+    {
+        "name": "أحرف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0014"
+        ],
+        "source_chunks": [
+            "islamic__نشاط__page_0014_1"
+        ]
+    },
+    {
+        "name": "الحروف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0014"
+        ],
+        "source_chunks": [
+            "islamic__نشاط__page_0014_1"
+        ]
+    },
+    {
+        "name": "هجاؤه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0014"
+        ],
+        "source_chunks": [
+            "islamic__نشاط__page_0014_1"
+        ]
+    },
+    {
+        "name": "بمقدار",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0015"
+        ],
+        "source_chunks": [
+            "islamic___page_0015_1"
+        ]
+    },
+    {
+        "name": "كلمة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0015",
+            "page_0055"
+        ],
+        "source_chunks": [
+            "islamic___page_0015_1",
+            "islamic___page_0055_2"
+        ]
+    },
+    {
+        "name": "همزة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0015"
+        ],
+        "source_chunks": [
+            "islamic___page_0015_1"
+        ]
+    },
+    {
+        "name": "مثال",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0015"
+        ],
+        "source_chunks": [
+            "islamic___page_0015_1"
+        ]
+    },
+    {
+        "name": "بيان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0016",
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic__سورة_page_0016_1",
+            "islamic___page_0165_5"
+        ]
+    },
+    {
+        "name": "والت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0016"
+        ],
+        "source_chunks": [
+            "islamic__سورة_page_0016_1"
+        ]
+    },
+    {
+        "name": "الاعتناء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0016"
+        ],
+        "source_chunks": [
+            "islamic__سورة_page_0016_1"
+        ]
+    },
+    {
+        "name": "تعالى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0016",
+            "page_0036",
+            "page_0065",
+            "page_0076",
+            "page_0086",
+            "page_0101",
+            "page_0107",
+            "page_0108",
+            "page_0112",
+            "page_0122",
+            "page_0133",
+            "page_0134",
+            "page_0136",
+            "page_0138",
+            "page_0139",
+            "page_0140",
+            "page_0141",
+            "page_0144",
+            "page_0145",
+            "page_0146",
+            "page_0148",
+            "page_0149",
+            "page_0154",
+            "page_0156",
+            "page_0157",
+            "page_0158",
+            "page_0160",
+            "page_0161"
+        ],
+        "source_chunks": [
+            "islamic__سورة_page_0016_1",
+            "islamic___page_0036_1",
+            "islamic___page_0065_1",
+            "islamic___page_0076_2",
+            "islamic___page_0086_3",
+            "islamic___page_0101_1",
+            "islamic___page_0107_1",
+            "islamic___page_0108_1",
+            "islamic___page_0112_1",
+            "islamic_النذو_مشروع_page_0122_2",
+            "islamic___page_0133_1",
+            "islamic__نشأة__page_0134_1",
+            "islamic___page_0136_1",
+            "islamic___page_0138_1",
+            "islamic___page_0139_1",
+            "islamic___page_0140_1",
+            "islamic___page_0141_1",
+            "islamic___page_0144_1",
+            "islamic___page_0145_1",
+            "islamic___page_0146_1",
+            "islamic___page_0148_1",
+            "islamic___page_0149_1",
+            "islamic_الإسل__page_0154_1",
+            "islamic___page_0156_1",
+            "islamic___page_0156_2",
+            "islamic___page_0157_1",
+            "islamic__حظ_ال_page_0158_1",
+            "islamic___page_0160_1",
+            "islamic___page_0161_1"
+        ]
+    },
+    {
+        "name": "دلالة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0016",
+            "page_0023"
+        ],
+        "source_chunks": [
+            "islamic__سورة_page_0016_1",
+            "islamic___page_0023_2"
+        ]
+    },
+    {
+        "name": "السورة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0017",
+            "page_0018"
+        ],
+        "source_chunks": [
+            "islamic___page_0017_1",
+            "islamic___page_0018_1"
+        ]
+    },
+    {
+        "name": "الأسرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0017"
+        ],
+        "source_chunks": [
+            "islamic___page_0017_1"
+        ]
+    },
+    {
+        "name": "الجريمة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0017",
+            "page_0022"
+        ],
+        "source_chunks": [
+            "islamic___page_0017_1",
+            "islamic___page_0022_1"
+        ]
+    },
+    {
+        "name": "النور",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0018",
+            "page_0053",
+            "page_0060"
+        ],
+        "source_chunks": [
+            "islamic___page_0018_1",
+            "islamic___page_0053_1",
+            "islamic___page_0060_1"
+        ]
+    },
+    {
+        "name": "فيها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0018",
+            "page_0041",
+            "page_0042",
+            "page_0046",
+            "page_0063",
+            "page_0071",
+            "page_0075",
+            "page_0079",
+            "page_0104",
+            "page_0120",
+            "page_0129",
+            "page_0131"
+        ],
+        "source_chunks": [
+            "islamic___page_0018_1",
+            "islamic___page_0041_1",
+            "islamic__حرمة__page_0042_2",
+            "islamic___page_0046_2",
+            "islamic__المشه_page_0063_1",
+            "islamic___page_0071_1",
+            "islamic___page_0075_1",
+            "islamic___page_0079_1",
+            "islamic___page_0104_1",
+            "islamic___page_0120_1",
+            "islamic___page_0129_3",
+            "islamic___page_0131_1"
+        ]
+    },
+    {
+        "name": "السماوات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0018",
+            "page_0054",
+            "page_0057"
+        ],
+        "source_chunks": [
+            "islamic___page_0018_1",
+            "islamic___page_0054_1",
+            "islamic___page_0057_1"
+        ]
+    },
+    {
+        "name": "والأرض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0018",
+            "page_0054",
+            "page_0057"
+        ],
+        "source_chunks": [
+            "islamic___page_0018_1",
+            "islamic___page_0054_1",
+            "islamic___page_0057_1"
+        ]
+    },
+    {
+        "name": "امرأة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0019",
+            "page_0046"
+        ],
+        "source_chunks": [
+            "islamic___page_0019_1",
+            "islamic___page_0046_2"
+        ]
+    },
+    {
+        "name": "يقال",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0019",
+            "page_0050"
+        ],
+        "source_chunks": [
+            "islamic___page_0019_1",
+            "islamic___page_0050_1"
+        ]
+    },
+    {
+        "name": "مرثد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0019"
+        ],
+        "source_chunks": [
+            "islamic___page_0019_1"
+        ]
+    },
+    {
+        "name": "الزنا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0019",
+            "page_0020",
+            "page_0021"
+        ],
+        "source_chunks": [
+            "islamic___page_0019_1",
+            "islamic___page_0020_1",
+            "islamic___page_0021_1"
+        ]
+    },
+    {
+        "name": "يأتي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0019",
+            "page_0023"
+        ],
+        "source_chunks": [
+            "islamic___page_0019_1",
+            "islamic___page_0023_1"
+        ]
+    },
+    {
+        "name": "الزانية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0020"
+        ],
+        "source_chunks": [
+            "islamic___page_0020_1"
+        ]
+    },
+    {
+        "name": "سبحانه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0020",
+            "page_0032",
+            "page_0033",
+            "page_0045",
+            "page_0054",
+            "page_0062",
+            "page_0067"
+        ],
+        "source_chunks": [
+            "islamic___page_0020_1",
+            "islamic___page_0032_1",
+            "islamic___page_0033_1",
+            "islamic___page_0045_1",
+            "islamic___page_0054_1",
+            "islamic___page_0062_1",
+            "islamic___page_0067_1"
+        ]
+    },
+    {
+        "name": "وتعالى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0020",
+            "page_0032",
+            "page_0033",
+            "page_0045",
+            "page_0054",
+            "page_0062",
+            "page_0067"
+        ],
+        "source_chunks": [
+            "islamic___page_0020_1",
+            "islamic___page_0032_1",
+            "islamic___page_0033_1",
+            "islamic___page_0045_1",
+            "islamic___page_0054_1",
+            "islamic___page_0062_1",
+            "islamic___page_0067_1"
+        ]
+    },
+    {
+        "name": "الآيات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0020",
+            "page_0022",
+            "page_0023",
+            "page_0030",
+            "page_0034",
+            "page_0035",
+            "page_0041",
+            "page_0043",
+            "page_0044",
+            "page_0049",
+            "page_0052",
+            "page_0061",
+            "page_0076",
+            "page_0079",
+            "page_0082",
+            "page_0083",
+            "page_0086",
+            "page_0099",
+            "page_0105"
+        ],
+        "source_chunks": [
+            "islamic___page_0020_1",
+            "islamic___page_0022_1",
+            "islamic___page_0023_2",
+            "islamic___page_0030_1",
+            "islamic___page_0034_1",
+            "islamic___page_0035_1",
+            "islamic___page_0041_1",
+            "islamic___page_0043_2",
+            "islamic___page_0044_1",
+            "islamic___page_0049_1",
+            "islamic___page_0052_1",
+            "islamic___page_0061_1",
+            "islamic___page_0076_1",
+            "islamic___page_0079_2",
+            "islamic___page_0082_1",
+            "islamic___page_0083_1",
+            "islamic___page_0086_3",
+            "islamic___page_0099_1",
+            "islamic___page_0105_1"
+        ]
+    },
+    {
+        "name": "تنفيذ",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0021",
+            "page_0089"
+        ],
+        "source_chunks": [
+            "islamic___page_0021_1",
+            "islamic___page_0089_1"
+        ]
+    },
+    {
+        "name": "حدود",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0021",
+            "page_0139"
+        ],
+        "source_chunks": [
+            "islamic___page_0021_1",
+            "islamic___page_0139_1"
+        ]
+    },
+    {
+        "name": "لماذا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0021",
+            "page_0057",
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0021_1",
+            "islamic___page_0057_1",
+            "islamic___page_0165_2",
+            "islamic___page_0165_6"
+        ]
+    },
+    {
+        "name": "المؤمنين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0021",
+            "page_0034",
+            "page_0055",
+            "page_0056",
+            "page_0069",
+            "page_0071"
+        ],
+        "source_chunks": [
+            "islamic___page_0021_1",
+            "islamic___page_0034_1",
+            "islamic___page_0055_2",
+            "islamic___page_0056_1",
+            "islamic___page_0069_1",
+            "islamic___page_0071_1"
+        ]
+    },
+    {
+        "name": "بالزنا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0022",
+            "page_0023"
+        ],
+        "source_chunks": [
+            "islamic___page_0022_1",
+            "islamic___page_0023_2"
+        ]
+    },
+    {
+        "name": "المجتمع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0022",
+            "page_0151"
+        ],
+        "source_chunks": [
+            "islamic___page_0022_1",
+            "islamic___page_0151_1"
+        ]
+    },
+    {
+        "name": "الناس",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0022",
+            "page_0026",
+            "page_0038",
+            "page_0107",
+            "page_0133",
+            "page_0143",
+            "page_0162"
+        ],
+        "source_chunks": [
+            "islamic___page_0022_1",
+            "islamic___page_0026_1",
+            "islamic___page_0038_1",
+            "islamic___page_0107_1",
+            "islamic___page_0133_1",
+            "islamic___page_0143_2",
+            "islamic___page_0162_1"
+        ]
+    },
+    {
+        "name": "القذف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0023"
+        ],
+        "source_chunks": [
+            "islamic___page_0023_1",
+            "islamic___page_0023_2"
+        ]
+    },
+    {
+        "name": "عليها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0023",
+            "page_0042",
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic___page_0023_1",
+            "islamic__حرمة__page_0042_1",
+            "islamic_الوقف__page_0125_5"
+        ]
+    },
+    {
+        "name": "يترت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0023"
+        ],
+        "source_chunks": [
+            "islamic___page_0023_1"
+        ]
+    },
+    {
+        "name": "بأربعة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0023"
+        ],
+        "source_chunks": [
+            "islamic___page_0023_1"
+        ]
+    },
+    {
+        "name": "توجيه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0023",
+            "page_0034",
+            "page_0070",
+            "page_0079"
+        ],
+        "source_chunks": [
+            "islamic___page_0023_2",
+            "islamic___page_0034_1",
+            "islamic___page_0070_1",
+            "islamic___page_0079_2"
+        ]
+    },
+    {
+        "name": "كانوا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0024"
+        ],
+        "source_chunks": [
+            "islamic___page_0024_1"
+        ]
+    },
+    {
+        "name": "يشون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0024"
+        ],
+        "source_chunks": [
+            "islamic___page_0024_1"
+        ]
+    },
+    {
+        "name": "ماذا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0024",
+            "page_0076"
+        ],
+        "source_chunks": [
+            "islamic___page_0024_1",
+            "islamic___page_0076_2"
+        ]
+    },
+    {
+        "name": "القاذ",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0024"
+        ],
+        "source_chunks": [
+            "islamic___page_0024_1"
+        ]
+    },
+    {
+        "name": "لآيات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0024"
+        ],
+        "source_chunks": [
+            "islamic___page_0024_1"
+        ]
+    },
+    {
+        "name": "السيدة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0025",
+            "page_0026",
+            "page_0027"
+        ],
+        "source_chunks": [
+            "islamic___page_0025_1",
+            "islamic___page_0026_1",
+            "islamic___page_0027_1"
+        ]
+    },
+    {
+        "name": "عائشة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0025",
+            "page_0027",
+            "page_0028",
+            "page_0034",
+            "page_0038",
+            "page_0122"
+        ],
+        "source_chunks": [
+            "islamic___page_0025_1",
+            "islamic___page_0027_1",
+            "islamic__دوافع_page_0028_1",
+            "islamic___page_0034_1",
+            "islamic___page_0038_1",
+            "islamic_النذو_مشروع_page_0122_2"
+        ]
+    },
+    {
+        "name": "بالرحيل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0025"
+        ],
+        "source_chunks": [
+            "islamic___page_0025_1"
+        ]
+    },
+    {
+        "name": "فقمت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0025"
+        ],
+        "source_chunks": [
+            "islamic___page_0025_1"
+        ]
+    },
+    {
+        "name": "فقلت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0026"
+        ],
+        "source_chunks": [
+            "islamic___page_0026_1"
+        ]
+    },
+    {
+        "name": "مسطح",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0026",
+            "page_0039"
+        ],
+        "source_chunks": [
+            "islamic___page_0026_1",
+            "islamic___page_0039_1"
+        ]
+    },
+    {
+        "name": "والله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0027",
+            "page_0028",
+            "page_0119",
+            "page_0120"
+        ],
+        "source_chunks": [
+            "islamic___page_0027_1",
+            "islamic__دوافع_page_0028_1",
+            "islamic__أقسام_page_0119_2",
+            "islamic___page_0120_1"
+        ]
+    },
+    {
+        "name": "بريئة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0027"
+        ],
+        "source_chunks": [
+            "islamic___page_0027_1"
+        ]
+    },
+    {
+        "name": "عندي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0027"
+        ],
+        "source_chunks": [
+            "islamic___page_0027_1"
+        ]
+    },
+    {
+        "name": "قالت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0028"
+        ],
+        "source_chunks": [
+            "islamic__دوافع_page_0028_1"
+        ]
+    },
+    {
+        "name": "أنزل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0028"
+        ],
+        "source_chunks": [
+            "islamic__دوافع_page_0028_1"
+        ]
+    },
+    {
+        "name": "وكان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0028",
+            "page_0164"
+        ],
+        "source_chunks": [
+            "islamic__دوافع_page_0028_1",
+            "islamic__الإيم_page_0164_3"
+        ]
+    },
+    {
+        "name": "الصدق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0028"
+        ],
+        "source_chunks": [
+            "islamic__دوافع_page_0028_2"
+        ]
+    },
+    {
+        "name": "جماعة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0028"
+        ],
+        "source_chunks": [
+            "islamic__دوافع_page_0028_2"
+        ]
+    },
+    {
+        "name": "صغيرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0028"
+        ],
+        "source_chunks": [
+            "islamic__دوافع_page_0028_2"
+        ]
+    },
+    {
+        "name": "منكم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0028"
+        ],
+        "source_chunks": [
+            "islamic__دوافع_page_0028_2"
+        ]
+    },
+    {
+        "name": "تأمرت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0028"
+        ],
+        "source_chunks": [
+            "islamic__دوافع_page_0028_2"
+        ]
+    },
+    {
+        "name": "حديث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0029"
+        ],
+        "source_chunks": [
+            "islamic___page_0029_1"
+        ]
+    },
+    {
+        "name": "المسلمين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0029",
+            "page_0111",
+            "page_0127"
+        ],
+        "source_chunks": [
+            "islamic___page_0029_1",
+            "islamic___page_0111_1",
+            "islamic___page_0127_1"
+        ]
+    },
+    {
+        "name": "وعلى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0029"
+        ],
+        "source_chunks": [
+            "islamic___page_0029_1"
+        ]
+    },
+    {
+        "name": "سلول",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0029"
+        ],
+        "source_chunks": [
+            "islamic___page_0029_1"
+        ]
+    },
+    {
+        "name": "المعاني",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0030",
+            "page_0035",
+            "page_0040",
+            "page_0044",
+            "page_0053",
+            "page_0061",
+            "page_0077"
+        ],
+        "source_chunks": [
+            "islamic___page_0030_1",
+            "islamic___page_0035_1",
+            "islamic___page_0040_1",
+            "islamic___page_0044_1",
+            "islamic___page_0053_1",
+            "islamic___page_0061_1",
+            "islamic___page_0077_1"
+        ]
+    },
+    {
+        "name": "اللغوية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0030",
+            "page_0035",
+            "page_0040",
+            "page_0053",
+            "page_0061"
+        ],
+        "source_chunks": [
+            "islamic___page_0030_1",
+            "islamic___page_0035_1",
+            "islamic___page_0040_1",
+            "islamic___page_0053_1",
+            "islamic___page_0061_1"
+        ]
+    },
+    {
+        "name": "أيوب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0031"
+        ],
+        "source_chunks": [
+            "islamic___page_0031_1"
+        ]
+    },
+    {
+        "name": "خيرا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0031"
+        ],
+        "source_chunks": [
+            "islamic___page_0031_1"
+        ]
+    },
+    {
+        "name": "الواجب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0031"
+        ],
+        "source_chunks": [
+            "islamic___page_0031_1"
+        ]
+    },
+    {
+        "name": "يليق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0031"
+        ],
+        "source_chunks": [
+            "islamic___page_0031_1"
+        ]
+    },
+    {
+        "name": "الفاحشة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0032"
+        ],
+        "source_chunks": [
+            "islamic___page_0032_1"
+        ]
+    },
+    {
+        "name": "عظيم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0032"
+        ],
+        "source_chunks": [
+            "islamic___page_0032_1"
+        ]
+    },
+    {
+        "name": "العقاب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0032"
+        ],
+        "source_chunks": [
+            "islamic___page_0032_1"
+        ]
+    },
+    {
+        "name": "اتباع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0033"
+        ],
+        "source_chunks": [
+            "islamic___page_0033_1"
+        ]
+    },
+    {
+        "name": "الشيطان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0033",
+            "page_0109"
+        ],
+        "source_chunks": [
+            "islamic___page_0033_1",
+            "islamic___page_0109_1"
+        ]
+    },
+    {
+        "name": "العذاب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0033"
+        ],
+        "source_chunks": [
+            "islamic___page_0033_1"
+        ]
+    },
+    {
+        "name": "المفترين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0034"
+        ],
+        "source_chunks": [
+            "islamic___page_0034_1"
+        ]
+    },
+    {
+        "name": "عودة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0035"
+        ],
+        "source_chunks": [
+            "islamic___page_0035_1"
+        ]
+    },
+    {
+        "name": "النزول",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0036",
+            "page_0086"
+        ],
+        "source_chunks": [
+            "islamic___page_0036_1",
+            "islamic___page_0086_2"
+        ]
+    },
+    {
+        "name": "قوله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0036",
+            "page_0076",
+            "page_0133",
+            "page_0139",
+            "page_0141",
+            "page_0160"
+        ],
+        "source_chunks": [
+            "islamic___page_0036_1",
+            "islamic___page_0076_2",
+            "islamic___page_0133_1",
+            "islamic___page_0139_1",
+            "islamic___page_0141_1",
+            "islamic___page_0160_1"
+        ]
+    },
+    {
+        "name": "الآي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0036",
+            "page_0040"
+        ],
+        "source_chunks": [
+            "islamic___page_0036_1",
+            "islamic___page_0040_1"
+        ]
+    },
+    {
+        "name": "البيان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0036",
+            "page_0072"
+        ],
+        "source_chunks": [
+            "islamic___page_0036_1",
+            "islamic___page_0072_3"
+        ]
+    },
+    {
+        "name": "الذين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0037",
+            "page_0047",
+            "page_0052",
+            "page_0100",
+            "page_0148"
+        ],
+        "source_chunks": [
+            "islamic___page_0037_1",
+            "islamic___page_0047_1",
+            "islamic___page_0052_1",
+            "islamic___page_0100_1",
+            "islamic___page_0148_1"
+        ]
+    },
+    {
+        "name": "المحصنات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0037"
+        ],
+        "source_chunks": [
+            "islamic___page_0037_1"
+        ]
+    },
+    {
+        "name": "دليل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0037"
+        ],
+        "source_chunks": [
+            "islamic___page_0037_1"
+        ]
+    },
+    {
+        "name": "منهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0037"
+        ],
+        "source_chunks": [
+            "islamic___page_0037_1"
+        ]
+    },
+    {
+        "name": "عنهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0037"
+        ],
+        "source_chunks": [
+            "islamic___page_0037_1"
+        ]
+    },
+    {
+        "name": "عنها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0038",
+            "page_0122"
+        ],
+        "source_chunks": [
+            "islamic___page_0038_1",
+            "islamic_النذو_مشروع_page_0122_2"
+        ]
+    },
+    {
+        "name": "الطيبة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0038"
+        ],
+        "source_chunks": [
+            "islamic___page_0038_1"
+        ]
+    },
+    {
+        "name": "الطاهرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0038"
+        ],
+        "source_chunks": [
+            "islamic___page_0038_1"
+        ]
+    },
+    {
+        "name": "الإنفاق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0039"
+        ],
+        "source_chunks": [
+            "islamic___page_0039_1"
+        ]
+    },
+    {
+        "name": "كانت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0039",
+            "page_0087",
+            "page_0120",
+            "page_0170"
+        ],
+        "source_chunks": [
+            "islamic___page_0039_1",
+            "islamic___page_0087_1",
+            "islamic___page_0120_1",
+            "islamic___page_0170_1"
+        ]
+    },
+    {
+        "name": "القربى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0039"
+        ],
+        "source_chunks": [
+            "islamic___page_0039_1"
+        ]
+    },
+    {
+        "name": "والمساكين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0039"
+        ],
+        "source_chunks": [
+            "islamic___page_0039_1"
+        ]
+    },
+    {
+        "name": "الاس",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0040"
+        ],
+        "source_chunks": [
+            "islamic___page_0040_1"
+        ]
+    },
+    {
+        "name": "بيوت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0040",
+            "page_0055"
+        ],
+        "source_chunks": [
+            "islamic___page_0040_1",
+            "islamic___page_0055_2"
+        ]
+    },
+    {
+        "name": "البيوت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0041",
+            "page_0043",
+            "page_0079",
+            "page_0080"
+        ],
+        "source_chunks": [
+            "islamic___page_0041_1",
+            "islamic___page_0043_2",
+            "islamic___page_0079_1",
+            "islamic___page_0080_1"
+        ]
+    },
+    {
+        "name": "الدخول",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0041"
+        ],
+        "source_chunks": [
+            "islamic___page_0041_1"
+        ]
+    },
+    {
+        "name": "البيت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0041",
+            "page_0043"
+        ],
+        "source_chunks": [
+            "islamic___page_0041_1",
+            "islamic___page_0043_1"
+        ]
+    },
+    {
+        "name": "أأستأذن",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0042"
+        ],
+        "source_chunks": [
+            "islamic__حرمة__page_0042_1"
+        ]
+    },
+    {
+        "name": "الاستئذان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0042",
+            "page_0074"
+        ],
+        "source_chunks": [
+            "islamic__حرمة__page_0042_1",
+            "islamic___page_0074_1"
+        ]
+    },
+    {
+        "name": "المحارم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0042"
+        ],
+        "source_chunks": [
+            "islamic__حرمة__page_0042_1"
+        ]
+    },
+    {
+        "name": "وروي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0042"
+        ],
+        "source_chunks": [
+            "islamic__حرمة__page_0042_1"
+        ]
+    },
+    {
+        "name": "السلام",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0042",
+            "page_0113",
+            "page_0134",
+            "page_0135"
+        ],
+        "source_chunks": [
+            "islamic__حرمة__page_0042_2",
+            "islamic___page_0113_1",
+            "islamic__نشأة__page_0134_1",
+            "islamic___page_0135_1"
+        ]
+    },
+    {
+        "name": "عليكم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0042",
+            "page_0074"
+        ],
+        "source_chunks": [
+            "islamic__حرمة__page_0042_2",
+            "islamic___page_0074_1"
+        ]
+    },
+    {
+        "name": "فقال",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0042",
+            "page_0045",
+            "page_0086",
+            "page_0117",
+            "page_0123",
+            "page_0130"
+        ],
+        "source_chunks": [
+            "islamic__حرمة__page_0042_2",
+            "islamic___page_0045_1",
+            "islamic___page_0086_2",
+            "islamic___page_0117_1",
+            "islamic___page_0123_2",
+            "islamic___page_0130_1"
+        ]
+    },
+    {
+        "name": "ورحمة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0042"
+        ],
+        "source_chunks": [
+            "islamic__حرمة__page_0042_2"
+        ]
+    },
+    {
+        "name": "دخول",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0043"
+        ],
+        "source_chunks": [
+            "islamic___page_0043_1",
+            "islamic___page_0043_2"
+        ]
+    },
+    {
+        "name": "عنهما",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0043"
+        ],
+        "source_chunks": [
+            "islamic___page_0043_1"
+        ]
+    },
+    {
+        "name": "كتاب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0043",
+            "page_0164",
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0043_1",
+            "islamic__الإيم_page_0164_2",
+            "islamic__الإيم_page_0164_3",
+            "islamic___page_0165_2"
+        ]
+    },
+    {
+        "name": "أخيه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0043",
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic___page_0043_1",
+            "islamic__الد_page_0128_2",
+            "islamic__الد_page_0128_4"
+        ]
+    },
+    {
+        "name": "أهلها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0043"
+        ],
+        "source_chunks": [
+            "islamic___page_0043_2"
+        ]
+    },
+    {
+        "name": "الآداب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0043"
+        ],
+        "source_chunks": [
+            "islamic___page_0043_2"
+        ]
+    },
+    {
+        "name": "واحدها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0044"
+        ],
+        "source_chunks": [
+            "islamic___page_0044_1"
+        ]
+    },
+    {
+        "name": "النساء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0044",
+            "page_0046",
+            "page_0047",
+            "page_0074"
+        ],
+        "source_chunks": [
+            "islamic___page_0044_1",
+            "islamic___page_0046_1",
+            "islamic___page_0047_1",
+            "islamic___page_0074_1"
+        ]
+    },
+    {
+        "name": "الحجاب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0044"
+        ],
+        "source_chunks": [
+            "islamic___page_0044_1"
+        ]
+    },
+    {
+        "name": "الرجل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0045"
+        ],
+        "source_chunks": [
+            "islamic___page_0045_1"
+        ]
+    },
+    {
+        "name": "أسماء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0045"
+        ],
+        "source_chunks": [
+            "islamic___page_0045_1"
+        ]
+    },
+    {
+        "name": "النظر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_1",
+            "islamic___page_0046_2"
+        ]
+    },
+    {
+        "name": "إليه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046",
+            "page_0047",
+            "page_0048",
+            "page_0062",
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_1",
+            "islamic___page_0047_2",
+            "islamic___page_0048_1",
+            "islamic___page_0062_1",
+            "islamic__الد_page_0128_1"
+        ]
+    },
+    {
+        "name": "النظرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_1"
+        ]
+    },
+    {
+        "name": "الأجنبي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_1"
+        ]
+    },
+    {
+        "name": "المرأة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_2"
+        ]
+    },
+    {
+        "name": "يجوز",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046",
+            "page_0079",
+            "page_0118",
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_2",
+            "islamic___page_0079_1",
+            "islamic___page_0118_1",
+            "islamic___page_0129_1",
+            "islamic___page_0129_2"
+        ]
+    },
+    {
+        "name": "عورة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_3"
+        ]
+    },
+    {
+        "name": "مقاصد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_3"
+        ]
+    },
+    {
+        "name": "البصر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046",
+            "page_0048"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_3",
+            "islamic___page_0048_1"
+        ]
+    },
+    {
+        "name": "ينظر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_3"
+        ]
+    },
+    {
+        "name": "الإنسان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0046",
+            "page_0139",
+            "page_0140",
+            "page_0142",
+            "page_0143",
+            "page_0144",
+            "page_0145",
+            "page_0149"
+        ],
+        "source_chunks": [
+            "islamic___page_0046_3",
+            "islamic___page_0139_1",
+            "islamic___page_0140_1",
+            "islamic___page_0142_1",
+            "islamic___page_0143_3",
+            "islamic___page_0144_1",
+            "islamic___page_0145_1",
+            "islamic___page_0149_1"
+        ]
+    },
+    {
+        "name": "البص",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0047"
+        ],
+        "source_chunks": [
+            "islamic___page_0047_1"
+        ]
+    },
+    {
+        "name": "الزينة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0047"
+        ],
+        "source_chunks": [
+            "islamic___page_0047_1"
+        ]
+    },
+    {
+        "name": "وحفظ",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0047"
+        ],
+        "source_chunks": [
+            "islamic___page_0047_1"
+        ]
+    },
+    {
+        "name": "التوبة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0047"
+        ],
+        "source_chunks": [
+            "islamic___page_0047_2"
+        ]
+    },
+    {
+        "name": "الحث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0047"
+        ],
+        "source_chunks": [
+            "islamic___page_0047_2"
+        ]
+    },
+    {
+        "name": "والحض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0047"
+        ],
+        "source_chunks": [
+            "islamic___page_0047_2"
+        ]
+    },
+    {
+        "name": "نهاية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0047"
+        ],
+        "source_chunks": [
+            "islamic___page_0047_2"
+        ]
+    },
+    {
+        "name": "وعدم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0048"
+        ],
+        "source_chunks": [
+            "islamic___page_0048_1"
+        ]
+    },
+    {
+        "name": "بسعادة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0048"
+        ],
+        "source_chunks": [
+            "islamic___page_0048_1"
+        ]
+    },
+    {
+        "name": "الدارين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0048"
+        ],
+        "source_chunks": [
+            "islamic___page_0048_1"
+        ]
+    },
+    {
+        "name": "الدنيا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0049",
+            "page_0108",
+            "page_0114",
+            "page_0128",
+            "page_0162"
+        ],
+        "source_chunks": [
+            "islamic___page_0049_1",
+            "islamic___page_0108_1",
+            "islamic___page_0114_1",
+            "islamic__الد_page_0128_2",
+            "islamic__الد_page_0128_4",
+            "islamic___page_0162_1"
+        ]
+    },
+    {
+        "name": "علاج",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0049"
+        ],
+        "source_chunks": [
+            "islamic___page_0049_1"
+        ]
+    },
+    {
+        "name": "الأزمات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0049"
+        ],
+        "source_chunks": [
+            "islamic___page_0049_1"
+        ]
+    },
+    {
+        "name": "الاجتماعية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0049"
+        ],
+        "source_chunks": [
+            "islamic___page_0049_1"
+        ]
+    },
+    {
+        "name": "الزواج",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0050",
+            "page_0111",
+            "page_0115"
+        ],
+        "source_chunks": [
+            "islamic___page_0050_1",
+            "islamic___page_0111_1",
+            "islamic___page_0115_1"
+        ]
+    },
+    {
+        "name": "الآية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0050",
+            "page_0056",
+            "page_0077",
+            "page_0080",
+            "page_0107",
+            "page_0109",
+            "page_0112"
+        ],
+        "source_chunks": [
+            "islamic___page_0050_1",
+            "islamic___page_0056_1",
+            "islamic___page_0077_1",
+            "islamic___page_0080_1",
+            "islamic___page_0107_1",
+            "islamic___page_0109_1",
+            "islamic___page_0112_1"
+        ]
+    },
+    {
+        "name": "الحياة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0050",
+            "page_0109",
+            "page_0114"
+        ],
+        "source_chunks": [
+            "islamic___page_0050_1",
+            "islamic___page_0109_1",
+            "islamic___page_0114_1"
+        ]
+    },
+    {
+        "name": "طريق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0050"
+        ],
+        "source_chunks": [
+            "islamic___page_0050_1"
+        ]
+    },
+    {
+        "name": "العبيد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0051"
+        ],
+        "source_chunks": [
+            "islamic___page_0051_1"
+        ]
+    },
+    {
+        "name": "يكون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0051",
+            "page_0055",
+            "page_0068",
+            "page_0075",
+            "page_0125",
+            "page_0129",
+            "page_0155"
+        ],
+        "source_chunks": [
+            "islamic___page_0051_1",
+            "islamic___page_0055_1",
+            "islamic___page_0068_2",
+            "islamic___page_0075_1",
+            "islamic_الوقف__page_0125_5",
+            "islamic___page_0129_1",
+            "islamic___page_0129_3",
+            "islamic___page_0155_1"
+        ]
+    },
+    {
+        "name": "الغنى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0051"
+        ],
+        "source_chunks": [
+            "islamic___page_0051_1"
+        ]
+    },
+    {
+        "name": "يريد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0051",
+            "page_0130"
+        ],
+        "source_chunks": [
+            "islamic___page_0051_1",
+            "islamic___page_0130_1"
+        ]
+    },
+    {
+        "name": "الصالحين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0051"
+        ],
+        "source_chunks": [
+            "islamic___page_0051_1"
+        ]
+    },
+    {
+        "name": "العفة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0051"
+        ],
+        "source_chunks": [
+            "islamic___page_0051_2"
+        ]
+    },
+    {
+        "name": "الشهوات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0051"
+        ],
+        "source_chunks": [
+            "islamic___page_0051_2"
+        ]
+    },
+    {
+        "name": "التعفف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0051"
+        ],
+        "source_chunks": [
+            "islamic___page_0051_2"
+        ]
+    },
+    {
+        "name": "الناحية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0051"
+        ],
+        "source_chunks": [
+            "islamic___page_0051_2"
+        ]
+    },
+    {
+        "name": "الإكراه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0052"
+        ],
+        "source_chunks": [
+            "islamic___page_0052_1"
+        ]
+    },
+    {
+        "name": "العرب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0052"
+        ],
+        "source_chunks": [
+            "islamic___page_0052_1"
+        ]
+    },
+    {
+        "name": "القنديل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0053"
+        ],
+        "source_chunks": [
+            "islamic___page_0053_1"
+        ]
+    },
+    {
+        "name": "المضيء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0053"
+        ],
+        "source_chunks": [
+            "islamic___page_0053_1"
+        ]
+    },
+    {
+        "name": "الكون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0054",
+            "page_0062",
+            "page_0064"
+        ],
+        "source_chunks": [
+            "islamic___page_0054_1",
+            "islamic___page_0062_1",
+            "islamic___page_0064_1"
+        ]
+    },
+    {
+        "name": "شجرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0055"
+        ],
+        "source_chunks": [
+            "islamic___page_0055_1"
+        ]
+    },
+    {
+        "name": "المؤمن",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0055",
+            "page_0125",
+            "page_0172"
+        ],
+        "source_chunks": [
+            "islamic___page_0055_1",
+            "islamic_الوقف__page_0125_4",
+            "islamic_العلم__page_0172_1"
+        ]
+    },
+    {
+        "name": "الأرض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0055",
+            "page_0064",
+            "page_0073",
+            "page_0149"
+        ],
+        "source_chunks": [
+            "islamic___page_0055_1",
+            "islamic___page_0064_1",
+            "islamic___page_0073_1",
+            "islamic___page_0149_1"
+        ]
+    },
+    {
+        "name": "أشرق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0055"
+        ],
+        "source_chunks": [
+            "islamic___page_0055_1"
+        ]
+    },
+    {
+        "name": "المساجد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0055",
+            "page_0056"
+        ],
+        "source_chunks": [
+            "islamic___page_0055_2",
+            "islamic___page_0056_1"
+        ]
+    },
+    {
+        "name": "رواه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0055",
+            "page_0142",
+            "page_0143"
+        ],
+        "source_chunks": [
+            "islamic___page_0055_2",
+            "islamic___page_0142_1",
+            "islamic___page_0143_2"
+        ]
+    },
+    {
+        "name": "المراد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0056"
+        ],
+        "source_chunks": [
+            "islamic___page_0056_1"
+        ]
+    },
+    {
+        "name": "برفعها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0056"
+        ],
+        "source_chunks": [
+            "islamic___page_0056_1"
+        ]
+    },
+    {
+        "name": "تدريب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0057",
+            "page_0065",
+            "page_0104",
+            "page_0159"
+        ],
+        "source_chunks": [
+            "islamic___page_0057_1",
+            "islamic___page_0065_1",
+            "islamic___page_0104_2",
+            "islamic___page_0159_1"
+        ]
+    },
+    {
+        "name": "هداية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0057"
+        ],
+        "source_chunks": [
+            "islamic___page_0057_1"
+        ]
+    },
+    {
+        "name": "قيمة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0058"
+        ],
+        "source_chunks": [
+            "islamic___page_0058_1"
+        ]
+    },
+    {
+        "name": "إيمان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0058",
+            "page_0060"
+        ],
+        "source_chunks": [
+            "islamic___page_0058_1",
+            "islamic___page_0060_1"
+        ]
+    },
+    {
+        "name": "الماء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0058"
+        ],
+        "source_chunks": [
+            "islamic___page_0058_1"
+        ]
+    },
+    {
+        "name": "الصالح",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0058",
+            "page_0072",
+            "page_0073",
+            "page_0176"
+        ],
+        "source_chunks": [
+            "islamic___page_0058_1",
+            "islamic___page_0072_1",
+            "islamic___page_0072_3",
+            "islamic___page_0073_1",
+            "islamic___page_0176_1"
+        ]
+    },
+    {
+        "name": "للكفار",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0058"
+        ],
+        "source_chunks": [
+            "islamic___page_0058_1"
+        ]
+    },
+    {
+        "name": "أعمالهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0059"
+        ],
+        "source_chunks": [
+            "islamic___page_0059_1"
+        ]
+    },
+    {
+        "name": "فوقه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0059"
+        ],
+        "source_chunks": [
+            "islamic___page_0059_1"
+        ]
+    },
+    {
+        "name": "النفع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0059"
+        ],
+        "source_chunks": [
+            "islamic___page_0059_1"
+        ]
+    },
+    {
+        "name": "الآخرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0059"
+        ],
+        "source_chunks": [
+            "islamic___page_0059_1"
+        ]
+    },
+    {
+        "name": "اشتد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0059"
+        ],
+        "source_chunks": [
+            "islamic___page_0059_1"
+        ]
+    },
+    {
+        "name": "ظلمة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0060"
+        ],
+        "source_chunks": [
+            "islamic___page_0060_1"
+        ]
+    },
+    {
+        "name": "بغير",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0060",
+            "page_0120"
+        ],
+        "source_chunks": [
+            "islamic___page_0060_1",
+            "islamic___page_0120_1"
+        ]
+    },
+    {
+        "name": "الكافر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0060",
+            "page_0088"
+        ],
+        "source_chunks": [
+            "islamic___page_0060_1",
+            "islamic___page_0088_2"
+        ]
+    },
+    {
+        "name": "دلائل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0061"
+        ],
+        "source_chunks": [
+            "islamic___page_0061_1"
+        ]
+    },
+    {
+        "name": "قدرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0061"
+        ],
+        "source_chunks": [
+            "islamic___page_0061_1"
+        ]
+    },
+    {
+        "name": "التأمل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0062"
+        ],
+        "source_chunks": [
+            "islamic___page_0062_1"
+        ]
+    },
+    {
+        "name": "المشهد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0063"
+        ],
+        "source_chunks": [
+            "islamic__المشه_page_0063_1"
+        ]
+    },
+    {
+        "name": "يعرض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0063"
+        ],
+        "source_chunks": [
+            "islamic__المشه_page_0063_1"
+        ]
+    },
+    {
+        "name": "مظاهر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0063"
+        ],
+        "source_chunks": [
+            "islamic__المشه_page_0063_1"
+        ]
+    },
+    {
+        "name": "السحاب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0063"
+        ],
+        "source_chunks": [
+            "islamic__المشه_page_0063_1"
+        ]
+    },
+    {
+        "name": "يمشي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0064"
+        ],
+        "source_chunks": [
+            "islamic___page_0064_1"
+        ]
+    },
+    {
+        "name": "التفكر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0064"
+        ],
+        "source_chunks": [
+            "islamic___page_0064_1"
+        ]
+    },
+    {
+        "name": "ومنها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0064"
+        ],
+        "source_chunks": [
+            "islamic___page_0064_1"
+        ]
+    },
+    {
+        "name": "بماذا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0065"
+        ],
+        "source_chunks": [
+            "islamic___page_0065_1"
+        ]
+    },
+    {
+        "name": "تكون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0065"
+        ],
+        "source_chunks": [
+            "islamic___page_0065_1"
+        ]
+    },
+    {
+        "name": "الرؤية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0065"
+        ],
+        "source_chunks": [
+            "islamic___page_0065_1"
+        ]
+    },
+    {
+        "name": "شكوا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0066"
+        ],
+        "source_chunks": [
+            "islamic___page_0066_1"
+        ]
+    },
+    {
+        "name": "المنافق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0066",
+            "page_0067",
+            "page_0173"
+        ],
+        "source_chunks": [
+            "islamic___page_0066_1",
+            "islamic___page_0067_1",
+            "islamic___page_0173_1"
+        ]
+    },
+    {
+        "name": "الكاذب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0066"
+        ],
+        "source_chunks": [
+            "islamic___page_0066_1"
+        ]
+    },
+    {
+        "name": "وصفات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0066"
+        ],
+        "source_chunks": [
+            "islamic___page_0066_1"
+        ]
+    },
+    {
+        "name": "المنافقين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0067",
+            "page_0070"
+        ],
+        "source_chunks": [
+            "islamic___page_0067_1",
+            "islamic___page_0070_1"
+        ]
+    },
+    {
+        "name": "الحق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0067",
+            "page_0108"
+        ],
+        "source_chunks": [
+            "islamic___page_0067_1",
+            "islamic___page_0108_1"
+        ]
+    },
+    {
+        "name": "التحاكم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0068"
+        ],
+        "source_chunks": [
+            "islamic___page_0068_1"
+        ]
+    },
+    {
+        "name": "الرسول",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0068",
+            "page_0069",
+            "page_0070",
+            "page_0081",
+            "page_0083",
+            "page_0135",
+            "page_0142",
+            "page_0153"
+        ],
+        "source_chunks": [
+            "islamic___page_0068_1",
+            "islamic___page_0069_1",
+            "islamic___page_0070_1",
+            "islamic___page_0081_1",
+            "islamic___page_0083_1",
+            "islamic___page_0135_1",
+            "islamic___page_0142_1",
+            "islamic___page_0153_1"
+        ]
+    },
+    {
+        "name": "رسوله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0068"
+        ],
+        "source_chunks": [
+            "islamic___page_0068_1"
+        ]
+    },
+    {
+        "name": "الشريعة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0068"
+        ],
+        "source_chunks": [
+            "islamic___page_0068_1"
+        ]
+    },
+    {
+        "name": "يؤمن",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0068",
+            "page_0167"
+        ],
+        "source_chunks": [
+            "islamic___page_0068_1",
+            "islamic___page_0167_1"
+        ]
+    },
+    {
+        "name": "وكون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0068"
+        ],
+        "source_chunks": [
+            "islamic___page_0068_2"
+        ]
+    },
+    {
+        "name": "أولا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0068"
+        ],
+        "source_chunks": [
+            "islamic___page_0068_2"
+        ]
+    },
+    {
+        "name": "قلوبهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0068"
+        ],
+        "source_chunks": [
+            "islamic___page_0068_2"
+        ]
+    },
+    {
+        "name": "ورسوله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0069"
+        ],
+        "source_chunks": [
+            "islamic___page_0069_1"
+        ]
+    },
+    {
+        "name": "فيما",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0069"
+        ],
+        "source_chunks": [
+            "islamic___page_0069_1"
+        ]
+    },
+    {
+        "name": "عندما",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0069"
+        ],
+        "source_chunks": [
+            "islamic___page_0069_1"
+        ]
+    },
+    {
+        "name": "الإيمان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0070",
+            "page_0072",
+            "page_0082",
+            "page_0109",
+            "page_0163",
+            "page_0164",
+            "page_0165",
+            "page_0167",
+            "page_0169"
+        ],
+        "source_chunks": [
+            "islamic___page_0070_1",
+            "islamic___page_0072_1",
+            "islamic___page_0082_1",
+            "islamic___page_0109_1",
+            "islamic___page_0163_1",
+            "islamic__الإيم_page_0164_1",
+            "islamic__الإيم_page_0164_2",
+            "islamic__الإيم_page_0164_3",
+            "islamic___page_0165_3",
+            "islamic___page_0165_6",
+            "islamic___page_0167_1",
+            "islamic___page_0169_1"
+        ]
+    },
+    {
+        "name": "أذكر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0070"
+        ],
+        "source_chunks": [
+            "islamic___page_0070_1"
+        ]
+    },
+    {
+        "name": "السلاح",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0071"
+        ],
+        "source_chunks": [
+            "islamic___page_0071_1"
+        ]
+    },
+    {
+        "name": "وحده",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0071",
+            "page_0146",
+            "page_0162"
+        ],
+        "source_chunks": [
+            "islamic___page_0071_1",
+            "islamic___page_0146_2",
+            "islamic___page_0162_1"
+        ]
+    },
+    {
+        "name": "خائفون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0071"
+        ],
+        "source_chunks": [
+            "islamic___page_0071_1"
+        ]
+    },
+    {
+        "name": "الوعد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_1"
+        ]
+    },
+    {
+        "name": "تمكين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_1"
+        ]
+    },
+    {
+        "name": "والعمل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072",
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_1",
+            "islamic__باب_ا_page_0175_1"
+        ]
+    },
+    {
+        "name": "معاذ",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_2"
+        ]
+    },
+    {
+        "name": "لبيك",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_2"
+        ]
+    },
+    {
+        "name": "وسعديك",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_2"
+        ]
+    },
+    {
+        "name": "العباد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072",
+            "page_0161"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_2",
+            "islamic___page_0161_1"
+        ]
+    },
+    {
+        "name": "ساعة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_2"
+        ]
+    },
+    {
+        "name": "وبعد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_3"
+        ]
+    },
+    {
+        "name": "العمل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072",
+            "page_0176"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_3",
+            "islamic___page_0176_1"
+        ]
+    },
+    {
+        "name": "الكامل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0072"
+        ],
+        "source_chunks": [
+            "islamic___page_0072_3"
+        ]
+    },
+    {
+        "name": "الاستخلاف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0073"
+        ],
+        "source_chunks": [
+            "islamic___page_0073_1"
+        ]
+    },
+    {
+        "name": "الصلاة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0073"
+        ],
+        "source_chunks": [
+            "islamic___page_0073_1"
+        ]
+    },
+    {
+        "name": "كثيرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0073"
+        ],
+        "source_chunks": [
+            "islamic___page_0073_1"
+        ]
+    },
+    {
+        "name": "داخل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0074"
+        ],
+        "source_chunks": [
+            "islamic___page_0074_1"
+        ]
+    },
+    {
+        "name": "الأوقات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0075",
+            "page_0076"
+        ],
+        "source_chunks": [
+            "islamic___page_0075_1",
+            "islamic___page_0076_1"
+        ]
+    },
+    {
+        "name": "استئذان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0075"
+        ],
+        "source_chunks": [
+            "islamic___page_0075_1"
+        ]
+    },
+    {
+        "name": "صلاة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0075",
+            "page_0076"
+        ],
+        "source_chunks": [
+            "islamic___page_0075_1",
+            "islamic___page_0076_2"
+        ]
+    },
+    {
+        "name": "أولياء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0076"
+        ],
+        "source_chunks": [
+            "islamic___page_0076_1"
+        ]
+    },
+    {
+        "name": "الأمور",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0076",
+            "page_0102"
+        ],
+        "source_chunks": [
+            "islamic___page_0076_1",
+            "islamic___page_0102_2"
+        ]
+    },
+    {
+        "name": "الصغار",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0076"
+        ],
+        "source_chunks": [
+            "islamic___page_0076_1"
+        ]
+    },
+    {
+        "name": "يفهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0076"
+        ],
+        "source_chunks": [
+            "islamic___page_0076_2"
+        ]
+    },
+    {
+        "name": "الحرج",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0077",
+            "page_0079",
+            "page_0080"
+        ],
+        "source_chunks": [
+            "islamic___page_0077_1",
+            "islamic___page_0079_2",
+            "islamic___page_0080_1"
+        ]
+    },
+    {
+        "name": "أصحاب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0077",
+            "page_0079"
+        ],
+        "source_chunks": [
+            "islamic___page_0077_1",
+            "islamic___page_0079_2"
+        ]
+    },
+    {
+        "name": "الأعذار",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0077",
+            "page_0079"
+        ],
+        "source_chunks": [
+            "islamic___page_0077_1",
+            "islamic___page_0079_2"
+        ]
+    },
+    {
+        "name": "الأكل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0079"
+        ],
+        "source_chunks": [
+            "islamic___page_0079_1"
+        ]
+    },
+    {
+        "name": "تحية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0079"
+        ],
+        "source_chunks": [
+            "islamic___page_0079_1"
+        ]
+    },
+    {
+        "name": "شاءوا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0080"
+        ],
+        "source_chunks": [
+            "islamic___page_0080_1"
+        ]
+    },
+    {
+        "name": "بالسلام",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0080"
+        ],
+        "source_chunks": [
+            "islamic___page_0080_1"
+        ]
+    },
+    {
+        "name": "يتسللون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0081"
+        ],
+        "source_chunks": [
+            "islamic___page_0081_1"
+        ]
+    },
+    {
+        "name": "لواذا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0081"
+        ],
+        "source_chunks": [
+            "islamic___page_0081_1"
+        ]
+    },
+    {
+        "name": "الخندق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0081"
+        ],
+        "source_chunks": [
+            "islamic___page_0081_1"
+        ]
+    },
+    {
+        "name": "وقائدها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0081"
+        ],
+        "source_chunks": [
+            "islamic___page_0081_1"
+        ]
+    },
+    {
+        "name": "النبي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0082",
+            "page_0083",
+            "page_0116",
+            "page_0165",
+            "page_0167",
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic___page_0082_1",
+            "islamic___page_0083_1",
+            "islamic__موانع_page_0116_1",
+            "islamic___page_0165_3",
+            "islamic___page_0167_1",
+            "islamic__باب_ا_page_0175_2"
+        ]
+    },
+    {
+        "name": "الانصراف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0082"
+        ],
+        "source_chunks": [
+            "islamic___page_0082_1"
+        ]
+    },
+    {
+        "name": "نزلت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0082"
+        ],
+        "source_chunks": [
+            "islamic___page_0082_1"
+        ]
+    },
+    {
+        "name": "ضرورة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0083",
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic___page_0083_1",
+            "islamic__باب_م_page_0177_2"
+        ]
+    },
+    {
+        "name": "لدعاء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0083"
+        ],
+        "source_chunks": [
+            "islamic___page_0083_1"
+        ]
+    },
+    {
+        "name": "مختارة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0084"
+        ],
+        "source_chunks": [
+            "islamic___page_0084_1"
+        ]
+    },
+    {
+        "name": "للتفسير",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0084"
+        ],
+        "source_chunks": [
+            "islamic___page_0084_1"
+        ]
+    },
+    {
+        "name": "والفهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0084"
+        ],
+        "source_chunks": [
+            "islamic___page_0084_1"
+        ]
+    },
+    {
+        "name": "المواريث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0084"
+        ],
+        "source_chunks": [
+            "islamic___page_0084_1"
+        ]
+    },
+    {
+        "name": "معاني",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0086",
+            "page_0100",
+            "page_0106",
+            "page_0165",
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic___page_0086_1",
+            "islamic___page_0100_1",
+            "islamic___page_0106_1",
+            "islamic___page_0165_4",
+            "islamic__باب_ا_page_0175_3"
+        ]
+    },
+    {
+        "name": "الكلمات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0086",
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic___page_0086_1",
+            "islamic__باب_م_page_0177_3"
+        ]
+    },
+    {
+        "name": "يوصيكم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0086"
+        ],
+        "source_chunks": [
+            "islamic___page_0086_1"
+        ]
+    },
+    {
+        "name": "يأمركم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0086"
+        ],
+        "source_chunks": [
+            "islamic___page_0086_1"
+        ]
+    },
+    {
+        "name": "ويفرض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0086"
+        ],
+        "source_chunks": [
+            "islamic___page_0086_1"
+        ]
+    },
+    {
+        "name": "الربيع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0086"
+        ],
+        "source_chunks": [
+            "islamic___page_0086_2"
+        ]
+    },
+    {
+        "name": "عمهما",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0086"
+        ],
+        "source_chunks": [
+            "islamic___page_0086_2"
+        ]
+    },
+    {
+        "name": "أسباب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0086"
+        ],
+        "source_chunks": [
+            "islamic___page_0086_2"
+        ]
+    },
+    {
+        "name": "الميراث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0086",
+            "page_0088",
+            "page_0089"
+        ],
+        "source_chunks": [
+            "islamic___page_0086_3",
+            "islamic___page_0088_1",
+            "islamic___page_0088_2",
+            "islamic___page_0089_1"
+        ]
+    },
+    {
+        "name": "للرجال",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0086"
+        ],
+        "source_chunks": [
+            "islamic___page_0086_3"
+        ]
+    },
+    {
+        "name": "حقوقهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_1"
+        ]
+    },
+    {
+        "name": "لأنها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_1"
+        ]
+    },
+    {
+        "name": "تنظر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_1"
+        ]
+    },
+    {
+        "name": "إليهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_1"
+        ]
+    },
+    {
+        "name": "العلم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087",
+            "page_0174",
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_2",
+            "islamic___page_0174_1",
+            "islamic__باب_ا_page_0175_3"
+        ]
+    },
+    {
+        "name": "الفرائض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_2"
+        ]
+    },
+    {
+        "name": "تعريفه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_2"
+        ]
+    },
+    {
+        "name": "يعرف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_2"
+        ]
+    },
+    {
+        "name": "ومقدار",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_2"
+        ]
+    },
+    {
+        "name": "الآباء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087",
+            "page_0146"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_3",
+            "islamic___page_0146_1"
+        ]
+    },
+    {
+        "name": "نظام",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_3"
+        ]
+    },
+    {
+        "name": "التوريث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_3"
+        ]
+    },
+    {
+        "name": "يشاء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0087"
+        ],
+        "source_chunks": [
+            "islamic___page_0087_3"
+        ]
+    },
+    {
+        "name": "الميت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_1",
+            "islamic___page_0088_3"
+        ]
+    },
+    {
+        "name": "المقانم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_1"
+        ]
+    },
+    {
+        "name": "والمغارم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_1"
+        ]
+    },
+    {
+        "name": "الشخص",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_1"
+        ]
+    },
+    {
+        "name": "الحديث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088",
+            "page_0170",
+            "page_0171",
+            "page_0177",
+            "page_0178"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_2",
+            "islamic___page_0170_1",
+            "islamic___page_0171_1",
+            "islamic__باب_م_page_0177_1",
+            "islamic__باب_م_page_0177_2",
+            "islamic___page_0178_1"
+        ]
+    },
+    {
+        "name": "المسلم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088",
+            "page_0122",
+            "page_0158",
+            "page_0161",
+            "page_0168"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_2",
+            "islamic_النذو_أنواع_page_0122_1",
+            "islamic__حظ_ال_page_0158_1",
+            "islamic___page_0161_1",
+            "islamic__علامة_page_0168_1"
+        ]
+    },
+    {
+        "name": "موانع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_2"
+        ]
+    },
+    {
+        "name": "الحقوق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_3"
+        ]
+    },
+    {
+        "name": "المتعلقة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_3"
+        ]
+    },
+    {
+        "name": "بالتركة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_3"
+        ]
+    },
+    {
+        "name": "التركة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0088"
+        ],
+        "source_chunks": [
+            "islamic___page_0088_3"
+        ]
+    },
+    {
+        "name": "توزيع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0089"
+        ],
+        "source_chunks": [
+            "islamic___page_0089_1"
+        ]
+    },
+    {
+        "name": "تسديد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0089"
+        ],
+        "source_chunks": [
+            "islamic___page_0089_1"
+        ]
+    },
+    {
+        "name": "يونه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0089"
+        ],
+        "source_chunks": [
+            "islamic___page_0089_1"
+        ]
+    },
+    {
+        "name": "الجد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0090"
+        ],
+        "source_chunks": [
+            "islamic_أنواع__page_0090_1"
+        ]
+    },
+    {
+        "name": "والث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0090"
+        ],
+        "source_chunks": [
+            "islamic_أنواع__page_0090_1"
+        ]
+    },
+    {
+        "name": "الأب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0090",
+            "page_0091"
+        ],
+        "source_chunks": [
+            "islamic_أنواع__page_0090_1",
+            "islamic___page_0091_1"
+        ]
+    },
+    {
+        "name": "بالفر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0090"
+        ],
+        "source_chunks": [
+            "islamic_أنواع__page_0090_1"
+        ]
+    },
+    {
+        "name": "يحجب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0091"
+        ],
+        "source_chunks": [
+            "islamic___page_0091_1"
+        ]
+    },
+    {
+        "name": "للميت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0091"
+        ],
+        "source_chunks": [
+            "islamic___page_0091_1"
+        ]
+    },
+    {
+        "name": "بالفرض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0091"
+        ],
+        "source_chunks": [
+            "islamic___page_0091_1"
+        ]
+    },
+    {
+        "name": "السدس",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0091",
+            "page_0092"
+        ],
+        "source_chunks": [
+            "islamic___page_0091_1",
+            "islamic___page_0092_1"
+        ]
+    },
+    {
+        "name": "الأبناء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0092"
+        ],
+        "source_chunks": [
+            "islamic___page_0092_1"
+        ]
+    },
+    {
+        "name": "الثلث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0092",
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0092_1",
+            "islamic___page_0123_4"
+        ]
+    },
+    {
+        "name": "الفرض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0092",
+            "page_0096"
+        ],
+        "source_chunks": [
+            "islamic___page_0092_1",
+            "islamic___page_0096_1"
+        ]
+    },
+    {
+        "name": "الوحيد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0092"
+        ],
+        "source_chunks": [
+            "islamic___page_0092_1"
+        ]
+    },
+    {
+        "name": "ميراث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0093",
+            "page_0094"
+        ],
+        "source_chunks": [
+            "islamic___page_0093_1",
+            "islamic___page_0094_1"
+        ]
+    },
+    {
+        "name": "الابن",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0093"
+        ],
+        "source_chunks": [
+            "islamic___page_0093_1"
+        ]
+    },
+    {
+        "name": "البنت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0093"
+        ],
+        "source_chunks": [
+            "islamic___page_0093_1"
+        ]
+    },
+    {
+        "name": "حالات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0093"
+        ],
+        "source_chunks": [
+            "islamic___page_0093_1"
+        ]
+    },
+    {
+        "name": "النصف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0093"
+        ],
+        "source_chunks": [
+            "islamic___page_0093_1"
+        ]
+    },
+    {
+        "name": "الإخوة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0094"
+        ],
+        "source_chunks": [
+            "islamic___page_0094_1"
+        ]
+    },
+    {
+        "name": "الأشقاء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0094"
+        ],
+        "source_chunks": [
+            "islamic___page_0094_1"
+        ]
+    },
+    {
+        "name": "المال",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0094",
+            "page_0097",
+            "page_0109"
+        ],
+        "source_chunks": [
+            "islamic___page_0094_1",
+            "islamic_خلاصة__page_0097_1",
+            "islamic___page_0109_1"
+        ]
+    },
+    {
+        "name": "الربع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0094"
+        ],
+        "source_chunks": [
+            "islamic___page_0094_1"
+        ]
+    },
+    {
+        "name": "شقيق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0095"
+        ],
+        "source_chunks": [
+            "islamic___page_0095_1"
+        ]
+    },
+    {
+        "name": "ملاحظة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0095"
+        ],
+        "source_chunks": [
+            "islamic___page_0095_1"
+        ]
+    },
+    {
+        "name": "بالأب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0095"
+        ],
+        "source_chunks": [
+            "islamic___page_0095_1"
+        ]
+    },
+    {
+        "name": "وبالفرع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0095"
+        ],
+        "source_chunks": [
+            "islamic___page_0095_1"
+        ]
+    },
+    {
+        "name": "الوارث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0095"
+        ],
+        "source_chunks": [
+            "islamic___page_0095_1"
+        ]
+    },
+    {
+        "name": "التعصيب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0096"
+        ],
+        "source_chunks": [
+            "islamic___page_0096_1"
+        ]
+    },
+    {
+        "name": "والتعصيب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0096"
+        ],
+        "source_chunks": [
+            "islamic___page_0096_1"
+        ]
+    },
+    {
+        "name": "وأخا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0096"
+        ],
+        "source_chunks": [
+            "islamic___page_0096_1"
+        ]
+    },
+    {
+        "name": "وأبا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0096"
+        ],
+        "source_chunks": [
+            "islamic___page_0096_1"
+        ]
+    },
+    {
+        "name": "الباقي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0097"
+        ],
+        "source_chunks": [
+            "islamic_خلاصة__page_0097_1"
+        ]
+    },
+    {
+        "name": "انفرد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0097"
+        ],
+        "source_chunks": [
+            "islamic_خلاصة__page_0097_1"
+        ]
+    },
+    {
+        "name": "الأخ",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0097"
+        ],
+        "source_chunks": [
+            "islamic_خلاصة__page_0097_1"
+        ]
+    },
+    {
+        "name": "بينهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0097"
+        ],
+        "source_chunks": [
+            "islamic_خلاصة__page_0097_1"
+        ]
+    },
+    {
+        "name": "أكمل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0098",
+            "page_0173"
+        ],
+        "source_chunks": [
+            "islamic___page_0098_1",
+            "islamic___page_0173_2"
+        ]
+    },
+    {
+        "name": "الجدول",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0098"
+        ],
+        "source_chunks": [
+            "islamic___page_0098_1"
+        ]
+    },
+    {
+        "name": "الآتي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0098",
+            "page_0159"
+        ],
+        "source_chunks": [
+            "islamic___page_0098_1",
+            "islamic___page_0159_1"
+        ]
+    },
+    {
+        "name": "المستحقون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0098"
+        ],
+        "source_chunks": [
+            "islamic___page_0098_1"
+        ]
+    },
+    {
+        "name": "عباد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0100",
+            "page_0102"
+        ],
+        "source_chunks": [
+            "islamic___page_0100_1",
+            "islamic___page_0102_2"
+        ]
+    },
+    {
+        "name": "الإسراف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0100"
+        ],
+        "source_chunks": [
+            "islamic___page_0100_1"
+        ]
+    },
+    {
+        "name": "المفردات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0100",
+            "page_0106"
+        ],
+        "source_chunks": [
+            "islamic___page_0100_1",
+            "islamic___page_0106_1"
+        ]
+    },
+    {
+        "name": "والمعنى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0101",
+            "page_0102",
+            "page_0103"
+        ],
+        "source_chunks": [
+            "islamic___page_0101_1",
+            "islamic___page_0102_1",
+            "islamic___page_0103_1"
+        ]
+    },
+    {
+        "name": "الأذى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0101",
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0101_1",
+            "islamic___page_0165_5"
+        ]
+    },
+    {
+        "name": "حلما",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0101"
+        ],
+        "source_chunks": [
+            "islamic___page_0101_1"
+        ]
+    },
+    {
+        "name": "والذين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0102"
+        ],
+        "source_chunks": [
+            "islamic___page_0102_1"
+        ]
+    },
+    {
+        "name": "أنفقوا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0102"
+        ],
+        "source_chunks": [
+            "islamic___page_0102_1"
+        ]
+    },
+    {
+        "name": "أموالهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0102"
+        ],
+        "source_chunks": [
+            "islamic___page_0102_1"
+        ]
+    },
+    {
+        "name": "أنفسهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0102"
+        ],
+        "source_chunks": [
+            "islamic___page_0102_1"
+        ]
+    },
+    {
+        "name": "الرحمن",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0102"
+        ],
+        "source_chunks": [
+            "islamic___page_0102_2"
+        ]
+    },
+    {
+        "name": "تدينا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0102"
+        ],
+        "source_chunks": [
+            "islamic___page_0102_2"
+        ]
+    },
+    {
+        "name": "وأنتم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0102"
+        ],
+        "source_chunks": [
+            "islamic___page_0102_2"
+        ]
+    },
+    {
+        "name": "يشهدون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0103"
+        ],
+        "source_chunks": [
+            "islamic___page_0103_1"
+        ]
+    },
+    {
+        "name": "مواضع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0103"
+        ],
+        "source_chunks": [
+            "islamic___page_0103_1"
+        ]
+    },
+    {
+        "name": "إليها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0103"
+        ],
+        "source_chunks": [
+            "islamic___page_0103_1"
+        ]
+    },
+    {
+        "name": "الشهادة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0103"
+        ],
+        "source_chunks": [
+            "islamic___page_0103_1"
+        ]
+    },
+    {
+        "name": "حسنت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_1"
+        ]
+    },
+    {
+        "name": "الغرفة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_1"
+        ]
+    },
+    {
+        "name": "قرارا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_1"
+        ]
+    },
+    {
+        "name": "وذلك",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_1"
+        ]
+    },
+    {
+        "name": "المشية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_2"
+        ]
+    },
+    {
+        "name": "معنى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104",
+            "page_0128",
+            "page_0137",
+            "page_0156",
+            "page_0165",
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_2",
+            "islamic__الد_page_0128_1",
+            "islamic___page_0137_2",
+            "islamic___page_0156_1",
+            "islamic___page_0165_6",
+            "islamic__باب_م_page_0177_3"
+        ]
+    },
+    {
+        "name": "هونا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_2"
+        ]
+    },
+    {
+        "name": "يقتروا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_2"
+        ]
+    },
+    {
+        "name": "تبين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_3"
+        ]
+    },
+    {
+        "name": "صنفا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_3"
+        ]
+    },
+    {
+        "name": "اكتبهما",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_3"
+        ]
+    },
+    {
+        "name": "كراستك",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0104"
+        ],
+        "source_chunks": [
+            "islamic___page_0104_3"
+        ]
+    },
+    {
+        "name": "المختارة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0105"
+        ],
+        "source_chunks": [
+            "islamic___page_0105_1"
+        ]
+    },
+    {
+        "name": "العدل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0105",
+            "page_0106"
+        ],
+        "source_chunks": [
+            "islamic___page_0105_1",
+            "islamic___page_0106_1"
+        ]
+    },
+    {
+        "name": "والوفاء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0105"
+        ],
+        "source_chunks": [
+            "islamic___page_0105_1"
+        ]
+    },
+    {
+        "name": "الأيمان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0106",
+            "page_0119",
+            "page_0121"
+        ],
+        "source_chunks": [
+            "islamic___page_0106_1",
+            "islamic__أقسام_page_0119_1",
+            "islamic___page_0121_2"
+        ]
+    },
+    {
+        "name": "الإنصاف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0106"
+        ],
+        "source_chunks": [
+            "islamic___page_0106_1"
+        ]
+    },
+    {
+        "name": "ولكل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0107"
+        ],
+        "source_chunks": [
+            "islamic___page_0107_1"
+        ]
+    },
+    {
+        "name": "العزيز",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0107"
+        ],
+        "source_chunks": [
+            "islamic___page_0107_1"
+        ]
+    },
+    {
+        "name": "إنكم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0108"
+        ],
+        "source_chunks": [
+            "islamic___page_0108_1"
+        ]
+    },
+    {
+        "name": "ضعفاء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0108"
+        ],
+        "source_chunks": [
+            "islamic___page_0108_1"
+        ]
+    },
+    {
+        "name": "وعقائدية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0110"
+        ],
+        "source_chunks": [
+            "islamic___page_0110_1"
+        ]
+    },
+    {
+        "name": "ولذا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0111"
+        ],
+        "source_chunks": [
+            "islamic___page_0111_1"
+        ]
+    },
+    {
+        "name": "اهتم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0112"
+        ],
+        "source_chunks": [
+            "islamic___page_0112_1"
+        ]
+    },
+    {
+        "name": "بالنسل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0112"
+        ],
+        "source_chunks": [
+            "islamic___page_0112_1"
+        ]
+    },
+    {
+        "name": "خشية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0113"
+        ],
+        "source_chunks": [
+            "islamic___page_0113_1"
+        ]
+    },
+    {
+        "name": "قائلا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0113"
+        ],
+        "source_chunks": [
+            "islamic___page_0113_1"
+        ]
+    },
+    {
+        "name": "الصافات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0113"
+        ],
+        "source_chunks": [
+            "islamic___page_0113_1"
+        ]
+    },
+    {
+        "name": "دعاءه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0113"
+        ],
+        "source_chunks": [
+            "islamic___page_0113_1"
+        ]
+    },
+    {
+        "name": "زينة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0114"
+        ],
+        "source_chunks": [
+            "islamic___page_0114_1"
+        ]
+    },
+    {
+        "name": "النسل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0114",
+            "page_0116",
+            "page_0118"
+        ],
+        "source_chunks": [
+            "islamic___page_0114_1",
+            "islamic__موانع_page_0116_1",
+            "islamic___page_0118_1"
+        ]
+    },
+    {
+        "name": "البشر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0114"
+        ],
+        "source_chunks": [
+            "islamic___page_0114_1"
+        ]
+    },
+    {
+        "name": "وقال",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0115",
+            "page_0125",
+            "page_0131"
+        ],
+        "source_chunks": [
+            "islamic___page_0115_1",
+            "islamic_الوقف__page_0125_3",
+            "islamic___page_0131_1"
+        ]
+    },
+    {
+        "name": "شرعت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0115"
+        ],
+        "source_chunks": [
+            "islamic___page_0115_1"
+        ]
+    },
+    {
+        "name": "الرعد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0115"
+        ],
+        "source_chunks": [
+            "islamic___page_0115_1"
+        ]
+    },
+    {
+        "name": "تدعو",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0116"
+        ],
+        "source_chunks": [
+            "islamic__موانع_page_0116_1"
+        ]
+    },
+    {
+        "name": "الزوجين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0116"
+        ],
+        "source_chunks": [
+            "islamic__موانع_page_0116_1"
+        ]
+    },
+    {
+        "name": "الحمل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0116",
+            "page_0117"
+        ],
+        "source_chunks": [
+            "islamic__موانع_page_0116_1",
+            "islamic___page_0117_1"
+        ]
+    },
+    {
+        "name": "الجنين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0117"
+        ],
+        "source_chunks": [
+            "islamic___page_0117_1"
+        ]
+    },
+    {
+        "name": "والأبناء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0117",
+            "page_0146"
+        ],
+        "source_chunks": [
+            "islamic___page_0117_1",
+            "islamic___page_0146_1"
+        ]
+    },
+    {
+        "name": "الإجهاض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0117"
+        ],
+        "source_chunks": [
+            "islamic___page_0117_1"
+        ]
+    },
+    {
+        "name": "تحديد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0118"
+        ],
+        "source_chunks": [
+            "islamic___page_0118_1"
+        ]
+    },
+    {
+        "name": "الضرر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0118"
+        ],
+        "source_chunks": [
+            "islamic___page_0118_1"
+        ]
+    },
+    {
+        "name": "الحلف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0119"
+        ],
+        "source_chunks": [
+            "islamic__أقسام_page_0119_1"
+        ]
+    },
+    {
+        "name": "صفاته",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0119"
+        ],
+        "source_chunks": [
+            "islamic__أقسام_page_0119_1"
+        ]
+    },
+    {
+        "name": "الجائز",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0119"
+        ],
+        "source_chunks": [
+            "islamic__أقسام_page_0119_1"
+        ]
+    },
+    {
+        "name": "الغموس",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0119"
+        ],
+        "source_chunks": [
+            "islamic__أقسام_page_0119_2"
+        ]
+    },
+    {
+        "name": "بالله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0119"
+        ],
+        "source_chunks": [
+            "islamic__أقسام_page_0119_2"
+        ]
+    },
+    {
+        "name": "الكبائر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0119"
+        ],
+        "source_chunks": [
+            "islamic__أقسام_page_0119_2"
+        ]
+    },
+    {
+        "name": "يمين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0121",
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0121_1",
+            "islamic___page_0123_1",
+            "islamic___page_0123_3"
+        ]
+    },
+    {
+        "name": "غيرها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0121"
+        ],
+        "source_chunks": [
+            "islamic___page_0121_1"
+        ]
+    },
+    {
+        "name": "منها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0121",
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0121_1",
+            "islamic___page_0137_3"
+        ]
+    },
+    {
+        "name": "ورأى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0121"
+        ],
+        "source_chunks": [
+            "islamic___page_0121_1"
+        ]
+    },
+    {
+        "name": "فليأت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0121"
+        ],
+        "source_chunks": [
+            "islamic___page_0121_1"
+        ]
+    },
+    {
+        "name": "كفارة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0121",
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0121_2",
+            "islamic___page_0123_1",
+            "islamic___page_0123_3"
+        ]
+    },
+    {
+        "name": "يجزئ",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0121"
+        ],
+        "source_chunks": [
+            "islamic___page_0121_2"
+        ]
+    },
+    {
+        "name": "الكفارة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0121"
+        ],
+        "source_chunks": [
+            "islamic___page_0121_2"
+        ]
+    },
+    {
+        "name": "النذور",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0122"
+        ],
+        "source_chunks": [
+            "islamic_النذو_أنواع_page_0122_1"
+        ]
+    },
+    {
+        "name": "مفرده",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0122"
+        ],
+        "source_chunks": [
+            "islamic_النذو_أنواع_page_0122_1"
+        ]
+    },
+    {
+        "name": "إلزام",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0122"
+        ],
+        "source_chunks": [
+            "islamic_النذو_أنواع_page_0122_1"
+        ]
+    },
+    {
+        "name": "نفسه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0122",
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic_النذو_أنواع_page_0122_1",
+            "islamic__باب_ا_page_0175_3"
+        ]
+    },
+    {
+        "name": "النذر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0122",
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic_النذو_مشروع_page_0122_2",
+            "islamic_النذو_أنواع_page_0122_3",
+            "islamic___page_0123_1"
+        ]
+    },
+    {
+        "name": "معصية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0122"
+        ],
+        "source_chunks": [
+            "islamic_النذو_مشروع_page_0122_2"
+        ]
+    },
+    {
+        "name": "المطلق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0122"
+        ],
+        "source_chunks": [
+            "islamic_النذو_أنواع_page_0122_3"
+        ]
+    },
+    {
+        "name": "وهذا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0122"
+        ],
+        "source_chunks": [
+            "islamic_النذو_أنواع_page_0122_3"
+        ]
+    },
+    {
+        "name": "النوع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0122"
+        ],
+        "source_chunks": [
+            "islamic_النذو_أنواع_page_0122_3"
+        ]
+    },
+    {
+        "name": "الوفاء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0122",
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic_النذو_أنواع_page_0122_3",
+            "islamic___page_0123_1"
+        ]
+    },
+    {
+        "name": "يقول",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123",
+            "page_0130"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_1",
+            "islamic___page_0130_1"
+        ]
+    },
+    {
+        "name": "وعليه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_2"
+        ]
+    },
+    {
+        "name": "وليه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_2"
+        ]
+    },
+    {
+        "name": "عباس",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_2"
+        ]
+    },
+    {
+        "name": "عبادة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123",
+            "page_0145",
+            "page_0162"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_2",
+            "islamic___page_0145_1",
+            "islamic___page_0162_1"
+        ]
+    },
+    {
+        "name": "نذرا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_3"
+        ]
+    },
+    {
+        "name": "فكفارته",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_3"
+        ]
+    },
+    {
+        "name": "يسمه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_3"
+        ]
+    },
+    {
+        "name": "لبابة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_4"
+        ]
+    },
+    {
+        "name": "يتصدق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_4"
+        ]
+    },
+    {
+        "name": "بماله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_4"
+        ]
+    },
+    {
+        "name": "أجزأه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0123"
+        ],
+        "source_chunks": [
+            "islamic___page_0123_4"
+        ]
+    },
+    {
+        "name": "أصله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_1"
+        ]
+    },
+    {
+        "name": "الحبس",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_1"
+        ]
+    },
+    {
+        "name": "وشرعا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_1"
+        ]
+    },
+    {
+        "name": "الملك",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_1"
+        ]
+    },
+    {
+        "name": "انقطع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_2"
+        ]
+    },
+    {
+        "name": "عمله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_2",
+            "islamic_الوقف__page_0125_4"
+        ]
+    },
+    {
+        "name": "ثلاث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_2"
+        ]
+    },
+    {
+        "name": "صدقة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_2"
+        ]
+    },
+    {
+        "name": "جارية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_2"
+        ]
+    },
+    {
+        "name": "موته",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_4"
+        ]
+    },
+    {
+        "name": "بناه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_4"
+        ]
+    },
+    {
+        "name": "يلحق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_4"
+        ]
+    },
+    {
+        "name": "الأوقاف",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_5"
+        ]
+    },
+    {
+        "name": "بلاد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0125"
+        ],
+        "source_chunks": [
+            "islamic_الوقف__page_0125_5"
+        ]
+    },
+    {
+        "name": "الحضارة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0127"
+        ],
+        "source_chunks": [
+            "islamic___page_0127_1"
+        ]
+    },
+    {
+        "name": "الإسلامي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0127",
+            "page_0149"
+        ],
+        "source_chunks": [
+            "islamic___page_0127_1",
+            "islamic___page_0149_1"
+        ]
+    },
+    {
+        "name": "لآخر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic__الد_page_0128_1"
+        ]
+    },
+    {
+        "name": "لينتفع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic__الد_page_0128_1"
+        ]
+    },
+    {
+        "name": "ليرد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic__الد_page_0128_1"
+        ]
+    },
+    {
+        "name": "الصدقة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic__الد_page_0128_2"
+        ]
+    },
+    {
+        "name": "كربة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic__الد_page_0128_2",
+            "islamic__الد_page_0128_4"
+        ]
+    },
+    {
+        "name": "العبد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic__الد_page_0128_2"
+        ]
+    },
+    {
+        "name": "الإباحة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic__الد_page_0128_3"
+        ]
+    },
+    {
+        "name": "استنبط",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic__الد_page_0128_4"
+        ]
+    },
+    {
+        "name": "النص",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0128"
+        ],
+        "source_chunks": [
+            "islamic__الد_page_0128_4"
+        ]
+    },
+    {
+        "name": "حيوان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0129_1"
+        ]
+    },
+    {
+        "name": "المدين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0129_1"
+        ]
+    },
+    {
+        "name": "اشتراط",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0129_2"
+        ]
+    },
+    {
+        "name": "سواء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0129_2"
+        ]
+    },
+    {
+        "name": "أكان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0129_2"
+        ]
+    },
+    {
+        "name": "بالزيادة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0129_2"
+        ]
+    },
+    {
+        "name": "الأشياء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0129_3"
+        ]
+    },
+    {
+        "name": "والحيوان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0129_3"
+        ]
+    },
+    {
+        "name": "المكيلات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0129"
+        ],
+        "source_chunks": [
+            "islamic___page_0129_3"
+        ]
+    },
+    {
+        "name": "سمعت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0130"
+        ],
+        "source_chunks": [
+            "islamic___page_0130_1"
+        ]
+    },
+    {
+        "name": "الدين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0130"
+        ],
+        "source_chunks": [
+            "islamic___page_0130_1"
+        ]
+    },
+    {
+        "name": "الأمة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0131",
+            "page_0133",
+            "page_0134",
+            "page_0135",
+            "page_0136",
+            "page_0142",
+            "page_0143",
+            "page_0144",
+            "page_0147",
+            "page_0148",
+            "page_0150",
+            "page_0151",
+            "page_0153"
+        ],
+        "source_chunks": [
+            "islamic___page_0131_1",
+            "islamic___page_0133_1",
+            "islamic__نشأة__page_0134_1",
+            "islamic___page_0135_1",
+            "islamic___page_0136_1",
+            "islamic___page_0142_2",
+            "islamic___page_0143_3",
+            "islamic___page_0144_1",
+            "islamic___page_0147_1",
+            "islamic___page_0148_1",
+            "islamic___page_0150_1",
+            "islamic___page_0151_1",
+            "islamic___page_0153_1"
+        ]
+    },
+    {
+        "name": "القرآن",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0131",
+            "page_0141",
+            "page_0152",
+            "page_0172",
+            "page_0173"
+        ],
+        "source_chunks": [
+            "islamic___page_0131_1",
+            "islamic___page_0141_1",
+            "islamic___page_0152_1",
+            "islamic_العلم__page_0172_1",
+            "islamic___page_0173_2"
+        ]
+    },
+    {
+        "name": "واحد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0133",
+            "page_0143"
+        ],
+        "source_chunks": [
+            "islamic___page_0133_1",
+            "islamic___page_0143_2"
+        ]
+    },
+    {
+        "name": "إبراهيم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0134",
+            "page_0135"
+        ],
+        "source_chunks": [
+            "islamic__نشأة__page_0134_1",
+            "islamic___page_0135_1"
+        ]
+    },
+    {
+        "name": "البقرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0134"
+        ],
+        "source_chunks": [
+            "islamic__نشأة__page_0134_1"
+        ]
+    },
+    {
+        "name": "الربانية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0136",
+            "page_0139"
+        ],
+        "source_chunks": [
+            "islamic___page_0136_1",
+            "islamic___page_0139_1"
+        ]
+    },
+    {
+        "name": "غاية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0136"
+        ],
+        "source_chunks": [
+            "islamic___page_0136_1"
+        ]
+    },
+    {
+        "name": "شترط",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_1"
+        ]
+    },
+    {
+        "name": "أدائها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_1"
+        ]
+    },
+    {
+        "name": "عقيدتها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_1"
+        ]
+    },
+    {
+        "name": "فالعقيدة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_1"
+        ]
+    },
+    {
+        "name": "مأخوذة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_1"
+        ]
+    },
+    {
+        "name": "شرعه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_2"
+        ]
+    },
+    {
+        "name": "وثانيهما",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_2"
+        ]
+    },
+    {
+        "name": "وبهذا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_2"
+        ]
+    },
+    {
+        "name": "يتحقق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_2"
+        ]
+    },
+    {
+        "name": "موعظة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_3"
+        ]
+    },
+    {
+        "name": "الشورى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_3"
+        ]
+    },
+    {
+        "name": "ونهى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_3"
+        ]
+    },
+    {
+        "name": "الابتداع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0137"
+        ],
+        "source_chunks": [
+            "islamic___page_0137_3"
+        ]
+    },
+    {
+        "name": "الوحي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0138"
+        ],
+        "source_chunks": [
+            "islamic___page_0138_1"
+        ]
+    },
+    {
+        "name": "الإلهي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0138"
+        ],
+        "source_chunks": [
+            "islamic___page_0138_1"
+        ]
+    },
+    {
+        "name": "الكريم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0138",
+            "page_0141",
+            "page_0152",
+            "page_0173"
+        ],
+        "source_chunks": [
+            "islamic___page_0138_1",
+            "islamic___page_0141_1",
+            "islamic___page_0152_1",
+            "islamic___page_0173_2"
+        ]
+    },
+    {
+        "name": "الإنساني",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0140"
+        ],
+        "source_chunks": [
+            "islamic___page_0140_1"
+        ]
+    },
+    {
+        "name": "الفقه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0140"
+        ],
+        "source_chunks": [
+            "islamic___page_0140_1"
+        ]
+    },
+    {
+        "name": "الجانب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0140"
+        ],
+        "source_chunks": [
+            "islamic___page_0140_1"
+        ]
+    },
+    {
+        "name": "حقوق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0141"
+        ],
+        "source_chunks": [
+            "islamic___page_0141_1"
+        ]
+    },
+    {
+        "name": "مبادئ",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0142"
+        ],
+        "source_chunks": [
+            "islamic___page_0142_2"
+        ]
+    },
+    {
+        "name": "الإنسانية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0142",
+            "page_0143",
+            "page_0145"
+        ],
+        "source_chunks": [
+            "islamic___page_0142_2",
+            "islamic___page_0143_1",
+            "islamic___page_0145_1"
+        ]
+    },
+    {
+        "name": "الأنفال",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0142"
+        ],
+        "source_chunks": [
+            "islamic___page_0142_2"
+        ]
+    },
+    {
+        "name": "مبدأ",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0143"
+        ],
+        "source_chunks": [
+            "islamic___page_0143_1"
+        ]
+    },
+    {
+        "name": "المساواة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0143"
+        ],
+        "source_chunks": [
+            "islamic___page_0143_1"
+        ]
+    },
+    {
+        "name": "ويقوم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0143"
+        ],
+        "source_chunks": [
+            "islamic___page_0143_1"
+        ]
+    },
+    {
+        "name": "المبدأ",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0143"
+        ],
+        "source_chunks": [
+            "islamic___page_0143_1"
+        ]
+    },
+    {
+        "name": "يؤثر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0143"
+        ],
+        "source_chunks": [
+            "islamic___page_0143_2"
+        ]
+    },
+    {
+        "name": "الحجرات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0143"
+        ],
+        "source_chunks": [
+            "islamic___page_0143_2"
+        ]
+    },
+    {
+        "name": "التقويم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0143",
+            "page_0165",
+            "page_0173",
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic___page_0143_3",
+            "islamic___page_0165_6",
+            "islamic___page_0173_2",
+            "islamic__باب_م_page_0177_3"
+        ]
+    },
+    {
+        "name": "ناقش",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0143"
+        ],
+        "source_chunks": [
+            "islamic___page_0143_3"
+        ]
+    },
+    {
+        "name": "رسالة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0144",
+            "page_0161"
+        ],
+        "source_chunks": [
+            "islamic___page_0144_1",
+            "islamic___page_0161_1"
+        ]
+    },
+    {
+        "name": "وتهتم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0146"
+        ],
+        "source_chunks": [
+            "islamic___page_0146_1"
+        ]
+    },
+    {
+        "name": "بالعلاقة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0146"
+        ],
+        "source_chunks": [
+            "islamic___page_0146_1"
+        ]
+    },
+    {
+        "name": "بالحيوان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0146"
+        ],
+        "source_chunks": [
+            "islamic___page_0146_2"
+        ]
+    },
+    {
+        "name": "اهتمت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0146"
+        ],
+        "source_chunks": [
+            "islamic___page_0146_2"
+        ]
+    },
+    {
+        "name": "وضعت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0146"
+        ],
+        "source_chunks": [
+            "islamic___page_0146_2"
+        ]
+    },
+    {
+        "name": "التعامل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0146"
+        ],
+        "source_chunks": [
+            "islamic___page_0146_2"
+        ]
+    },
+    {
+        "name": "التشريعات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0147"
+        ],
+        "source_chunks": [
+            "islamic___page_0147_1"
+        ]
+    },
+    {
+        "name": "تشمل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0147"
+        ],
+        "source_chunks": [
+            "islamic___page_0147_1"
+        ]
+    },
+    {
+        "name": "الفرد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0147"
+        ],
+        "source_chunks": [
+            "islamic___page_0147_1"
+        ]
+    },
+    {
+        "name": "الوسطية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0148"
+        ],
+        "source_chunks": [
+            "islamic___page_0148_1"
+        ]
+    },
+    {
+        "name": "وبين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0149"
+        ],
+        "source_chunks": [
+            "islamic___page_0149_1"
+        ]
+    },
+    {
+        "name": "الأمم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0150"
+        ],
+        "source_chunks": [
+            "islamic___page_0150_1"
+        ]
+    },
+    {
+        "name": "الأخرى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0150"
+        ],
+        "source_chunks": [
+            "islamic___page_0150_1"
+        ]
+    },
+    {
+        "name": "الفرق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0150"
+        ],
+        "source_chunks": [
+            "islamic___page_0150_1"
+        ]
+    },
+    {
+        "name": "الثبات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0151",
+            "page_0152"
+        ],
+        "source_chunks": [
+            "islamic___page_0151_1",
+            "islamic___page_0152_1"
+        ]
+    },
+    {
+        "name": "والمرونة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0151"
+        ],
+        "source_chunks": [
+            "islamic___page_0151_1"
+        ]
+    },
+    {
+        "name": "المرونة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0152"
+        ],
+        "source_chunks": [
+            "islamic___page_0152_1"
+        ]
+    },
+    {
+        "name": "وغيرها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0152"
+        ],
+        "source_chunks": [
+            "islamic___page_0152_1"
+        ]
+    },
+    {
+        "name": "اذكر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0153"
+        ],
+        "source_chunks": [
+            "islamic___page_0153_1"
+        ]
+    },
+    {
+        "name": "بشرية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0153"
+        ],
+        "source_chunks": [
+            "islamic___page_0153_1"
+        ]
+    },
+    {
+        "name": "الربوبية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0154",
+            "page_0155",
+            "page_0157"
+        ],
+        "source_chunks": [
+            "islamic_الإسل__page_0154_1",
+            "islamic___page_0155_1",
+            "islamic___page_0157_1"
+        ]
+    },
+    {
+        "name": "الرب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0154"
+        ],
+        "source_chunks": [
+            "islamic_الإسل__page_0154_1"
+        ]
+    },
+    {
+        "name": "إقرار",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0155"
+        ],
+        "source_chunks": [
+            "islamic___page_0155_1"
+        ]
+    },
+    {
+        "name": "المشركين",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0155"
+        ],
+        "source_chunks": [
+            "islamic___page_0155_1"
+        ]
+    },
+    {
+        "name": "الألوهية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0156",
+            "page_0157"
+        ],
+        "source_chunks": [
+            "islamic___page_0156_1",
+            "islamic___page_0156_2",
+            "islamic___page_0157_1"
+        ]
+    },
+    {
+        "name": "الإله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0156"
+        ],
+        "source_chunks": [
+            "islamic___page_0156_1"
+        ]
+    },
+    {
+        "name": "أجله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0156"
+        ],
+        "source_chunks": [
+            "islamic___page_0156_2"
+        ]
+    },
+    {
+        "name": "الأنعام",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0156"
+        ],
+        "source_chunks": [
+            "islamic___page_0156_2"
+        ]
+    },
+    {
+        "name": "وقوله",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0156"
+        ],
+        "source_chunks": [
+            "islamic___page_0156_2"
+        ]
+    },
+    {
+        "name": "وتوحيد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0157"
+        ],
+        "source_chunks": [
+            "islamic___page_0157_1"
+        ]
+    },
+    {
+        "name": "الأسماء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0158"
+        ],
+        "source_chunks": [
+            "islamic__حظ_ال_page_0158_1"
+        ]
+    },
+    {
+        "name": "والصفات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0158"
+        ],
+        "source_chunks": [
+            "islamic__حظ_ال_page_0158_1"
+        ]
+    },
+    {
+        "name": "الصفات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0158"
+        ],
+        "source_chunks": [
+            "islamic__حظ_ال_page_0158_1"
+        ]
+    },
+    {
+        "name": "والص",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0159"
+        ],
+        "source_chunks": [
+            "islamic___page_0159_1"
+        ]
+    },
+    {
+        "name": "الأس",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0159"
+        ],
+        "source_chunks": [
+            "islamic___page_0159_1"
+        ]
+    },
+    {
+        "name": "الفر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0159"
+        ],
+        "source_chunks": [
+            "islamic___page_0159_1"
+        ]
+    },
+    {
+        "name": "وأثبت",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0160"
+        ],
+        "source_chunks": [
+            "islamic___page_0160_1"
+        ]
+    },
+    {
+        "name": "والعلم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0163",
+            "page_0164"
+        ],
+        "source_chunks": [
+            "islamic___page_0163_1",
+            "islamic__الإيم_page_0164_1"
+        ]
+    },
+    {
+        "name": "السنة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0163",
+            "page_0164"
+        ],
+        "source_chunks": [
+            "islamic___page_0163_1",
+            "islamic__الإيم_page_0164_1"
+        ]
+    },
+    {
+        "name": "صحيح",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0164"
+        ],
+        "source_chunks": [
+            "islamic__الإيم_page_0164_2"
+        ]
+    },
+    {
+        "name": "البخاري",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0164",
+            "page_0165",
+            "page_0169"
+        ],
+        "source_chunks": [
+            "islamic__الإيم_page_0164_2",
+            "islamic__الإيم_page_0164_3",
+            "islamic___page_0165_1",
+            "islamic___page_0169_1"
+        ]
+    },
+    {
+        "name": "السن",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0164"
+        ],
+        "source_chunks": [
+            "islamic__الإيم_page_0164_3"
+        ]
+    },
+    {
+        "name": "اهتمام",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_1"
+        ]
+    },
+    {
+        "name": "العلماء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_1"
+        ]
+    },
+    {
+        "name": "بصحيح",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_1"
+        ]
+    },
+    {
+        "name": "أنسب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_1"
+        ]
+    },
+    {
+        "name": "الباري",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_2"
+        ]
+    },
+    {
+        "name": "عمدة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_2"
+        ]
+    },
+    {
+        "name": "القاري",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_2"
+        ]
+    },
+    {
+        "name": "شعبة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_3",
+            "islamic___page_0165_6"
+        ]
+    },
+    {
+        "name": "هريرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165",
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_3",
+            "islamic__باب_ا_page_0175_2"
+        ]
+    },
+    {
+        "name": "وستون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_3"
+        ]
+    },
+    {
+        "name": "القطعة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_4"
+        ]
+    },
+    {
+        "name": "يبعث",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_4"
+        ]
+    },
+    {
+        "name": "فردات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_4"
+        ]
+    },
+    {
+        "name": "العدد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_4"
+        ]
+    },
+    {
+        "name": "الحياء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_5"
+        ]
+    },
+    {
+        "name": "الأحكام",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_5"
+        ]
+    },
+    {
+        "name": "والآداب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0165"
+        ],
+        "source_chunks": [
+            "islamic___page_0165_5"
+        ]
+    },
+    {
+        "name": "لنفسه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0167"
+        ],
+        "source_chunks": [
+            "islamic___page_0167_1"
+        ]
+    },
+    {
+        "name": "لأخيه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0167"
+        ],
+        "source_chunks": [
+            "islamic___page_0167_1"
+        ]
+    },
+    {
+        "name": "اللسان",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0168"
+        ],
+        "source_chunks": [
+            "islamic__علامة_page_0168_1"
+        ]
+    },
+    {
+        "name": "اليد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0168"
+        ],
+        "source_chunks": [
+            "islamic__علامة_page_0168_1"
+        ]
+    },
+    {
+        "name": "المسلمون",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0168"
+        ],
+        "source_chunks": [
+            "islamic__علامة_page_0168_1"
+        ]
+    },
+    {
+        "name": "إيذاء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0168"
+        ],
+        "source_chunks": [
+            "islamic__علامة_page_0168_1"
+        ]
+    },
+    {
+        "name": "النفاق",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0169"
+        ],
+        "source_chunks": [
+            "islamic___page_0169_1"
+        ]
+    },
+    {
+        "name": "مراد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0169"
+        ],
+        "source_chunks": [
+            "islamic___page_0169_1"
+        ]
+    },
+    {
+        "name": "بذكر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0169"
+        ],
+        "source_chunks": [
+            "islamic___page_0169_1"
+        ]
+    },
+    {
+        "name": "الهجرة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0170"
+        ],
+        "source_chunks": [
+            "islamic___page_0170_1"
+        ]
+    },
+    {
+        "name": "الأعمال",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0170"
+        ],
+        "source_chunks": [
+            "islamic___page_0170_1"
+        ]
+    },
+    {
+        "name": "الجسد",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0170"
+        ],
+        "source_chunks": [
+            "islamic___page_0170_1"
+        ]
+    },
+    {
+        "name": "المشتبهات",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0171"
+        ],
+        "source_chunks": [
+            "islamic___page_0171_1"
+        ]
+    },
+    {
+        "name": "الحمى",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0171"
+        ],
+        "source_chunks": [
+            "islamic___page_0171_1"
+        ]
+    },
+    {
+        "name": "العرض",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0171"
+        ],
+        "source_chunks": [
+            "islamic___page_0171_1"
+        ]
+    },
+    {
+        "name": "المرء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0171"
+        ],
+        "source_chunks": [
+            "islamic___page_0171_1"
+        ]
+    },
+    {
+        "name": "ماجه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0172",
+            "page_0173"
+        ],
+        "source_chunks": [
+            "islamic_العلم__page_0172_1",
+            "islamic___page_0173_2"
+        ]
+    },
+    {
+        "name": "يقرأ",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0172"
+        ],
+        "source_chunks": [
+            "islamic_العلم__page_0172_1"
+        ]
+    },
+    {
+        "name": "كمثل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0172"
+        ],
+        "source_chunks": [
+            "islamic_العلم__page_0172_1"
+        ]
+    },
+    {
+        "name": "نصيب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0173"
+        ],
+        "source_chunks": [
+            "islamic___page_0173_1"
+        ]
+    },
+    {
+        "name": "ومنهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0173"
+        ],
+        "source_chunks": [
+            "islamic___page_0173_1"
+        ]
+    },
+    {
+        "name": "تأثر",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0173"
+        ],
+        "source_chunks": [
+            "islamic___page_0173_1"
+        ]
+    },
+    {
+        "name": "ظاهره",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0173"
+        ],
+        "source_chunks": [
+            "islamic___page_0173_1"
+        ]
+    },
+    {
+        "name": "العالم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0174"
+        ],
+        "source_chunks": [
+            "islamic___page_0174_1"
+        ]
+    },
+    {
+        "name": "طريقا",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0174"
+        ],
+        "source_chunks": [
+            "islamic___page_0174_1"
+        ]
+    },
+    {
+        "name": "الجنة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0174"
+        ],
+        "source_chunks": [
+            "islamic___page_0174_1"
+        ]
+    },
+    {
+        "name": "لتضع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0174"
+        ],
+        "source_chunks": [
+            "islamic___page_0174_1"
+        ]
+    },
+    {
+        "name": "الانتفاع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic__باب_ا_page_0175_1"
+        ]
+    },
+    {
+        "name": "بالعلم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic__باب_ا_page_0175_1"
+        ]
+    },
+    {
+        "name": "دعاء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic__باب_ا_page_0175_2"
+        ]
+    },
+    {
+        "name": "فالنار",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic__باب_ا_page_0175_2"
+        ]
+    },
+    {
+        "name": "اللهم",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic__باب_ا_page_0175_2"
+        ]
+    },
+    {
+        "name": "القلب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic__باب_ا_page_0175_3"
+        ]
+    },
+    {
+        "name": "الحجارة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0175"
+        ],
+        "source_chunks": [
+            "islamic__باب_ا_page_0175_3"
+        ]
+    },
+    {
+        "name": "الآتية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0176",
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic___page_0176_1",
+            "islamic__باب_م_page_0177_3"
+        ]
+    },
+    {
+        "name": "النار",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0176"
+        ],
+        "source_chunks": [
+            "islamic___page_0176_1"
+        ]
+    },
+    {
+        "name": "هباء",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0176"
+        ],
+        "source_chunks": [
+            "islamic___page_0176_1"
+        ]
+    },
+    {
+        "name": "حامل",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic__باب_م_page_0177_1"
+        ]
+    },
+    {
+        "name": "فوعاها",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic__باب_م_page_0177_1"
+        ]
+    },
+    {
+        "name": "القيامة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic__باب_م_page_0177_1"
+        ]
+    },
+    {
+        "name": "لجام",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic__باب_م_page_0177_1"
+        ]
+    },
+    {
+        "name": "مصادره",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic__باب_م_page_0177_2"
+        ]
+    },
+    {
+        "name": "الموثوقة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic__باب_م_page_0177_2"
+        ]
+    },
+    {
+        "name": "المضبوطة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic__باب_م_page_0177_2"
+        ]
+    },
+    {
+        "name": "مقالتي",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0177"
+        ],
+        "source_chunks": [
+            "islamic__باب_م_page_0177_3"
+        ]
+    },
+    {
+        "name": "النبوية",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0178"
+        ],
+        "source_chunks": [
+            "islamic___page_0178_1"
+        ]
+    },
+    {
+        "name": "أكتسب",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0178"
+        ],
+        "source_chunks": [
+            "islamic___page_0178_1"
+        ]
+    },
+    {
+        "name": "والفقه",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0178"
+        ],
+        "source_chunks": [
+            "islamic___page_0178_1"
+        ]
+    },
+    {
+        "name": "نضارة",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0178"
+        ],
+        "source_chunks": [
+            "islamic___page_0178_1"
+        ]
+    },
+    {
+        "name": "جميع",
+        "type": "مصطلح",
+        "source_pages": [
+            "page_0180"
+        ],
+        "source_chunks": [
+            "islamic___page_0180_1"
+        ]
+    }
+]
